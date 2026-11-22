@@ -17,7 +17,7 @@ const KHOOZO_PAY = {
   manual: {
     whatsapp: "8801818120900", // country code, no "+" or spaces
     wallets: [
-      { id: "bKash", number: "01719023054", type: "Personal", color: "#e2136e" },
+      { id: "bKash", number: "01719023054", type: "Personal", color: "#e2136e", qr: "assets/pay/bkash-qr.jpg" },
     ],
   },
 };
@@ -293,6 +293,7 @@ const KHOOZO_TRAINING_I18N = {
     "pay.manual.s2": "Copy the Transaction ID (TrxID) from the confirmation SMS.",
     "pay.manual.s3": "Fill in the details below and confirm on WhatsApp — we'll verify and enrol you.",
     "pay.manual.wallet": "Paid with", "pay.manual.sender": "Your {wallet} number", "pay.manual.trx": "Transaction ID (TrxID)",
+    "pay.manual.qr.h": "Or scan to pay", "pay.manual.qr.p": "Scan this Bangla QR with your {wallet} or bank app, then Send Money the exact amount. Tap the code to open it larger.",
     "pay.manual.copy": "Copy", "pay.manual.copied": "Copied", "pay.manual.btn": "Confirm payment on WhatsApp",
     "pay.err.trx": "Enter the TrxID from your SMS (8–12 letters/digits)",
     "res.submitted": "Payment submitted", "res.submitted.p": "We'll verify your TrxID and confirm your seat on WhatsApp, usually within 1 hour.",
@@ -345,6 +346,7 @@ const KHOOZO_TRAINING_I18N = {
     "pay.manual.s2": "কনফার্মেশন SMS থেকে ট্রানজেকশন আইডি (TrxID) কপি করুন।",
     "pay.manual.s3": "নিচের তথ্য পূরণ করে হোয়াটসঅ্যাপে কনফার্ম করুন — আমরা যাচাই করে এনরোল করে দেব।",
     "pay.manual.wallet": "যে মাধ্যমে পাঠিয়েছেন", "pay.manual.sender": "আপনার {wallet} নম্বর", "pay.manual.trx": "ট্রানজেকশন আইডি (TrxID)",
+    "pay.manual.qr.h": "অথবা স্ক্যান করে পেমেন্ট করুন", "pay.manual.qr.p": "আপনার {wallet} বা ব্যাংক অ্যাপ দিয়ে এই বাংলা QR স্ক্যান করুন, তারপর ঠিক অঙ্কটি সেন্ড মানি করুন। বড় করে দেখতে কোডে ট্যাপ করুন।",
     "pay.manual.copy": "কপি", "pay.manual.copied": "কপি হয়েছে", "pay.manual.btn": "হোয়াটসঅ্যাপে পেমেন্ট কনফার্ম করুন",
     "pay.err.trx": "SMS-এর TrxID দিন (৮–১২ অক্ষর/সংখ্যা)",
     "res.submitted": "পেমেন্ট জমা হয়েছে", "res.submitted.p": "আমরা আপনার TrxID যাচাই করে হোয়াটসঅ্যাপে সিট কনফার্ম করব, সাধারণত ১ ঘণ্টার মধ্যে।",
@@ -621,6 +623,10 @@ if (typeof KHOOZO_I18N_DICT !== "undefined") {
           <div><small>${esc(w.id)} ${esc(w.type)} · Send Money</small><b>${digits(w.number)}</b></div>
           <button type="button" class="btn btn-outline btn-sm" data-copy="${w.number}"><i class="fa-regular ${s.copied ? "fa-circle-check" : "fa-copy"}"></i> ${t(s.copied ? "pay.manual.copied" : "pay.manual.copy")}</button>
         </div>
+        ${w.qr ? `<div class="pay-qr">
+          <a href="${esc(w.qr)}" target="_blank" rel="noopener"><img src="${esc(w.qr)}" alt="${esc(w.id)} QR code for ${esc(w.number)}" loading="lazy" width="200"></a>
+          <div><b><i class="fa-solid fa-qrcode" aria-hidden="true"></i> ${t("pay.manual.qr.h")}</b><p>${t("pay.manual.qr.p", { wallet: esc(w.id) })}</p></div>
+        </div>` : ""}
         <ol class="pay-steps">
           <li>${t("pay.manual.s1", { wallet: esc(w.id), amount: `<b>${taka(it.price)}</b>` })}</li>
           <li>${t("pay.manual.s2")}</li>

@@ -251,3 +251,11 @@
 .res.is-submitted .res-head { background: linear-gradient(135deg, #f59e0b, #d1550f); }
 .res-wa { background: #25d366; color: #fff; }
 .res-wa:hover { background: #1ebe57; }
+
+/* bKash / bank Bangla QR in the Send Money panel */
+.pay-qr { display: flex; align-items: center; gap: 18px; margin: 14px 0 4px; padding: 14px; border-radius: 14px; border: 1px dashed var(--w, #e2136e); background: color-mix(in srgb, var(--w, #e2136e) 5%, transparent); }
+.pay-qr a { flex-shrink: 0; display: block; border-radius: 12px; overflow: hidden; background: #fff; box-shadow: 0 6px 18px rgba(0,0,0,.12); }
+.pay-qr img { display: block; width: 150px; height: auto; }
+.pay-qr b { display: flex; align-items: center; gap: 8px; color: var(--w, #e2136e); font-size: 1rem; }
+.pay-qr p { margin: 6px 0 0; font-size: .88rem; line-height: 1.5; color: var(--ink-soft); }
+@media (max-width: 480px) { .pay-qr { flex-direction: column; text-align: center; } .pay-qr img { width: 200px; } .pay-qr b { justify-content: center; } }
