@@ -21,6 +21,7 @@ Login, items, reviews and order checkout come from the shared **[khoozo_laravel]
 ├── property.html          Property details
 ├── cart.html              Cart
 ├── favorites.html         Favorites, saved on this device
+├── ecommerce.html         E-commerce store (Marketplace 360 storefront template)
 ├── pay.html               Checkout
 ├── pay-gateway.html       Sandbox payment screen
 ├── pay-result.html        Payment result
@@ -36,6 +37,8 @@ Login, items, reviews and order checkout come from the shared **[khoozo_laravel]
 │   ├── admin.js           Website admin page
 │   ├── products.js, training.js, projects-data.js   Built-in items and their pages
 │   ├── cart.js, favorites.js, detail.js
+│   ├── ecommerce.js       E-commerce store: shelves, filters, product sheet, WhatsApp cart
+│   ├── store-data.js      Built-in E-commerce categories and products
 │   └── main.js, animation.js
 │
 ├── css/                   style, responsive, animation, products, training
@@ -49,6 +52,7 @@ Login, items, reviews and order checkout come from the shared **[khoozo_laravel]
 | Feature | Where the data lives | If the API is unreachable |
 |---|---|---|
 | Items (Training, IT, Digital, Real Estate) | `catalog_items` | Shows the last-loaded or built-in items |
+| E-commerce store products | `catalog_items` with type `STORE_PRODUCT` | Shows the built-in items in `js/store-data.js` |
 | Home reviews | `customer_reviews` | Review section stays hidden |
 | Login | `users`, through `POST /auth/google` | Sign-in shows an error |
 | Cart and favorites | This browser's localStorage | Keeps working |

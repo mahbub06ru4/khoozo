@@ -15,7 +15,7 @@
 
   /* Highlight the menu item for pages that don't use the homepage scrollspy. */
   const page = location.pathname.split("/").pop();
-  const active = { "product.html": "[data-nav-shop]", "cart.html": "[data-nav-shop]", "favorites.html": "[data-nav-shop]" }[page]
+  const active = { "ecommerce.html": "[data-nav-ecom]", "product.html": "[data-nav-shop]", "cart.html": "[data-nav-shop]", "favorites.html": "[data-nav-shop]" }[page]
     || (page === "project.html" && new URLSearchParams(location.search).get("id") === "khoozo" ? "[data-nav-app]" : null);
   if (active) {
     const el = document.querySelector(".nav " + active);
