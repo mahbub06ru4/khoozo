@@ -101,7 +101,7 @@ def header(page, solid):
 <a class="skip-link" href="#main">Skip to content</a>
 <header class="site-header{' is-solid' if solid else ''}">
   <div class="container header-inner">
-    <a class="brand" href="index.html" aria-label="Khoozo home"><img src="assets/logo.png" alt="" width="42" height="42"><b>Khoozo</b></a>
+    <a class="brand" href="index.html"><img src="assets/logo-blue.png" alt="Khoozo (খুঁজো) home" width="64" height="54"></a>
     <nav class="nav" id="mainNav" aria-label="Main">
       {link("index.html", "Home")}
       <div class="nav-drop{sol_cur}">
@@ -141,7 +141,7 @@ def footer(scripts=("js/site.js",)):
     return f"""<footer class="footer">
   <div class="container footer-grid">
     <div>
-      <a class="brand" href="index.html"><img src="assets/logo.png" alt="" width="42" height="42"><b>Khoozo</b></a>
+      <a class="brand" href="index.html"><img src="assets/logo-white.png" alt="Khoozo (খুঁজো)" width="90" height="76" loading="lazy"></a>
       <p>One brand, multiple solutions: technology, digital products and business services that make everyday life simpler and help businesses grow.</p>
       <div class="socials">{socials}</div>
     </div>
