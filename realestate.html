@@ -1,402 +1,138 @@
 <!DOCTYPE html>
-<html lang="en" data-theme="light">
+<html lang="en" class="no-js">
 <head>
-<!-- ============================================================
-     Khoozo — realestate.html
-     Static page. Pure HTML5 + CSS3 + Vanilla JS.
-     No frameworks, no build step. GitHub Pages ready.
-     ============================================================ -->
 <meta charset="UTF-8">
-<!-- ============ GOOGLE ADSENSE ============ -->
-<meta name="google-adsense-account" content="ca-pub-8779372289272533">
-<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8779372289272533"
-     crossorigin="anonymous"></script>
-
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta http-equiv="X-UA-Compatible" content="IE=edge">
-
-<!-- ============ PRIMARY SEO ============ -->
+<meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Real Estate | Khoozo</title>
-<meta name="description" content="Khoozo Real Estate land share and property projects in Bangladesh.">
-<meta name="keywords" content="Khoozo, Khoozo IT, Khoozo Real Estate, Khoozo Travel, IT consultancy Dhaka, real estate consultancy Dhaka, student visa consultancy Bangladesh, travel agency Dhaka">
-<meta name="author" content="Md. Mahbubur Rahman — Khoozo">
-<meta name="robots" content="noindex, follow">
-<link rel="canonical" href="https://mahbub06ru4.github.io/khoozo/realestate.html">
-<meta name="theme-color" content="#9E1B1B">
-
-<!-- ============ OPEN GRAPH ============ -->
+<meta name="description" content="Khoozo Real Estate: land share in Sector 17 Uttara, apartment buying consultancy and advice for builders in Dhaka.">
+<link rel="canonical" href="https://www.khoozo.com/realestate.html">
+<meta name="theme-color" content="#2563EB">
+<meta name="google-adsense-account" content="ca-pub-8779372289272533">
 <meta property="og:type" content="website">
-<meta property="og:url" content="https://mahbub06ru4.github.io/khoozo/realestate.html">
 <meta property="og:site_name" content="Khoozo">
+<meta property="og:url" content="https://www.khoozo.com/realestate.html">
 <meta property="og:title" content="Real Estate | Khoozo">
-<meta property="og:description" content="Khoozo Real Estate land share and property projects in Bangladesh.">
-<meta property="og:image" content="https://mahbub06ru4.github.io/khoozo/assets/logo.png">
+<meta property="og:description" content="Khoozo Real Estate: land share in Sector 17 Uttara, apartment buying consultancy and advice for builders in Dhaka.">
+<meta property="og:image" content="https://www.khoozo.com/assets/logo.png">
 <meta property="og:locale" content="en_US">
-
-<!-- ============ TWITTER CARD ============ -->
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Khoozo — One Place for Every Solution">
-<meta name="twitter:description" content="Multiple services, one accountable team: IT, real estate, travel, training and digital products.">
-<meta name="twitter:image" content="https://mahbub06ru4.github.io/khoozo/assets/logo.png">
-
-<!-- ============ FAVICON & MANIFEST ============ -->
+<meta name="twitter:title" content="Real Estate | Khoozo">
+<meta name="twitter:description" content="Khoozo Real Estate: land share in Sector 17 Uttara, apartment buying consultancy and advice for builders in Dhaka.">
+<meta name="twitter:image" content="https://www.khoozo.com/assets/logo.png">
 <link rel="icon" type="image/png" href="assets/logo.png">
 <link rel="apple-touch-icon" href="assets/logo.png">
 <link rel="manifest" href="manifest.json">
-
-<!-- ============ FONTS (Google Fonts — permitted external dependency) ============ -->
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600;9..144,700&family=Inter:wght@400;500;600;700;800&family=IBM+Plex+Mono:wght@400;500;600&family=Hind+Siliguri:wght@400;500;600;700&display=swap" rel="stylesheet">
-
-<!-- ============ FONT AWESOME (permitted external dependency) ============ -->
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
-
-<!-- ============ STYLES ============ -->
-<link rel="stylesheet" href="css/style.css">
-<link rel="stylesheet" href="css/responsive.css">
-<link rel="stylesheet" href="css/animation.css">
-<link rel="stylesheet" href="css/products.css">
-
-<!-- ============ STRUCTURED DATA (schema.org JSON-LD) ============ -->
+<link rel="stylesheet" href="css/site.css">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8779372289272533" crossorigin="anonymous"></script>
 </head>
 <body>
-
-<!-- ============================================================
-     PRELOADER
-     ============================================================ -->
-<div class="preloader" id="preloader" aria-hidden="true">
-  <div class="preloader-mark" data-i18n="brand.name">Khoozo</div>
-  <div class="preloader-bar"><span></span></div>
-</div>
-
-<!-- ============================================================
-     SCROLL PROGRESS BAR
-     ============================================================ -->
-<div class="scroll-progress" id="scrollProgress" aria-hidden="true"><span id="scrollProgressFill"></span></div>
-
-<a class="skip-link" href="#main" data-i18n="a11y.skip">Skip to content</a>
-
-<!-- ============================================================
-     HEADER / STICKY NAVIGATION
-     ============================================================ -->
-<header class="site-header" id="siteHeader">
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header is-solid">
   <div class="container header-inner">
-    <a href="index.html#home" class="brand">
-      <img class="brand-mark" src="assets/logo.png" alt="Khoozo logo" data-i18n-alt="a11y.logo">
-      <span class="brand-name"><span data-i18n="brand.name">Khoozo</span><em data-i18n="brand.tagline">One Place for Every Solution</em></span>
-    </a>
-
-    <nav class="nav" id="mainNav" aria-label="Primary navigation" data-i18n-aria="a11y.nav">
-      <a href="index.html#home" data-i18n="nav.home">Home</a>
-      <a href="project.html?id=khoozo" data-nav-app data-i18n="navbar.app">Khoozo App</a>
-      <a href="index.html#products"-shop data-i18n="navbar.shop">Shop</a>
-      <a href="ecommerce.html" data-nav-ecom data-i18n="navbar.ecommerce">E-commerce</a>
-      <a href="https://topnews.khoozo.com/" class="nav-ext" target="_blank" rel="noopener" data-i18n="navbar.news">Top News</a>
-      <a href="https://blog.khoozo.com/" class="nav-ext" target="_blank" rel="noopener" data-i18n="navbar.blog">Blog</a>
-      <a href="index.html#about" data-i18n="nav.about">About Us</a>
-      <a href="index.html#contact" class="btn btn-sm btn-primary nav-contact" data-i18n="nav.contact">Contact</a>
+    <a class="brand" href="index.html" aria-label="Khoozo home"><img src="assets/logo.png" alt="" width="42" height="42"><b>Khoozo</b></a>
+    <nav class="nav" id="mainNav" aria-label="Main">
+      <a href="index.html">Home</a>
+      <div class="nav-drop is-current">
+        <button type="button" aria-expanded="false" aria-controls="megaMenu">Our Solutions <i class="fa-solid fa-chevron-down" aria-hidden="true"></i></button>
+        <div class="mega" id="megaMenu">
+          <a href="app.html"><span class="mi"><i class="fa-solid fa-magnifying-glass-location" aria-hidden="true"></i></span><span><b>Khoozo App</b><small>Post a task, get offers from people nearby</small></span></a><a href="shop.html"><span class="mi"><i class="fa-solid fa-bag-shopping" aria-hidden="true"></i></span><span><b>Khoozo Shop</b><small>Digital products, software and courses</small></span></a><a href="it.html"><span class="mi"><i class="fa-solid fa-laptop-code" aria-hidden="true"></i></span><span><b>IT &amp; Software</b><small>Websites, apps and custom software</small></span></a><a href="travel.html"><span class="mi"><i class="fa-solid fa-plane-departure" aria-hidden="true"></i></span><span><b>Travel &amp; Visa</b><small>Tickets, visas and holiday packages</small></span></a><a href="realestate.html"><span class="mi"><i class="fa-solid fa-building" aria-hidden="true"></i></span><span><b>Real Estate</b><small>Land share and property consultancy</small></span></a><a href="training.html"><span class="mi"><i class="fa-solid fa-graduation-cap" aria-hidden="true"></i></span><span><b>Training &amp; Education</b><small>Career courses with a certificate</small></span></a>
+          <div class="mega-foot"><span>Not sure which fits? We'll point you the right way.</span><a class="link-arrow" href="solutions.html">All solutions <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a></div>
+        </div>
+      </div>
+      <a href="app.html">Khoozo App</a>
+      <a href="shop.html">Shop</a>
+      <a href="projects.html">Projects</a>
+      <a href="about.html">About Us</a>
+      <a href="contact.html">Contact</a>
+      <div class="nav-mobile-foot">
+        <a class="btn btn-primary" href="https://shop.khoozo.com" target="_blank" rel="noopener">Visit Khoozo Shop <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i></a>
+        <a class="btn btn-ghost" href="https://wa.me/8801818120900" target="_blank" rel="noopener"><i class="fa-brands fa-whatsapp" aria-hidden="true"></i> WhatsApp us</a>
+      </div>
     </nav>
-
-    <div class="header-actions">
-      <a class="cart-toggle fav-toggle" href="favorites.html" aria-label="Favorites" data-i18n-aria="a11y.fav">
-        <i class="fa-solid fa-heart" aria-hidden="true"></i>
-        <span class="fav-badge is-hidden">0</span>
-      </a>
-      <a class="cart-toggle" href="cart.html" aria-label="View cart" data-i18n-aria="a11y.cart">
-        <i class="fa-solid fa-cart-shopping" aria-hidden="true"></i>
-        <span class="cart-badge is-hidden">0</span>
-      </a>
-      <a class="cart-toggle account-toggle" href="login.html" aria-label="Log in" data-i18n-aria="a11y.login">
-        <i class="fa-solid fa-user" aria-hidden="true"></i>
-      </a>
-      <button class="burger" id="burger" aria-label="Open menu" data-i18n-aria="a11y.menu.open" aria-expanded="false" aria-controls="mainNav">
-        <span></span><span></span><span></span>
-      </button>
+    <div class="header-cta">
+      <a class="btn btn-primary btn-sm" href="https://shop.khoozo.com" target="_blank" rel="noopener">Visit Shop <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i></a>
     </div>
+    <button class="burger" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mainNav"><span></span><span></span><span></span></button>
   </div>
 </header>
-
+<div class="nav-scrim" aria-hidden="true"></div>
 <main id="main">
-
-<!-- ============================================================
-     KHOOZO REAL ESTATE
-     ============================================================ -->
-<section id="realestate" class="section">
+<section class="page-hero">
   <div class="container">
-    <div class="section-head reveal">
-      <p class="eyebrow" data-i18n="realestate.eyebrow">Khoozo Real Estate</p>
-      <h2 data-i18n="realestate.h2">Property decisions, handled with full transparency</h2>
-      <p data-i18n="realestate.p">Land share, apartment buying, and advisory for builders — see our live portfolio further down this page.</p>
-    </div>
-
-    <div class="service-group reveal">
-      <div class="cards-grid">
-        <article class="service-card">
-          <span class="service-icon"><i class="fa-solid fa-layer-group" aria-hidden="true"></i></span>
-          <h4 data-i18n="realestate.card1.title">Land Share Project</h4>
-          <p data-i18n="realestate.card1.body">Vetted joint land-development opportunities with transparent ownership share.</p>
-        </article>
-        <article class="service-card">
-          <span class="service-icon"><i class="fa-solid fa-building-user" aria-hidden="true"></i></span>
-          <h4 data-i18n="realestate.card2.title">Apartment Consultancy</h4>
-          <p data-i18n="realestate.card2.body">End-to-end apartment buying guidance — legal check, pricing, and negotiation.</p>
-        </article>
-        <article class="service-card">
-          <span class="service-icon"><i class="fa-solid fa-helmet-safety" aria-hidden="true"></i></span>
-          <h4 data-i18n="realestate.card3.title">Builders Consultancy</h4>
-          <p data-i18n="realestate.card3.body">Advisory for builders and developers on planning, compliance and sales strategy.</p>
-        </article>
-      </div>
-    </div>
-    <div class="section-cta reveal"><a class="btn btn-outline" href="#realestate-portfolio"><span data-i18n="realestate.cta">See our property portfolio</span> <i class="fa-solid fa-arrow-down" aria-hidden="true"></i></a></div>
+    <nav class="crumbs" aria-label="Breadcrumb"><a href="index.html">Home</a><i class="fa-solid fa-chevron-right" aria-hidden="true"></i><span>Real Estate</span></nav>
+    <p class="eyebrow">Khoozo Real Estate</p>
+    <h1>Property decisions, made with full transparency</h1>
+    <p class="lede">Land share opportunities, apartment buying guidance and advisory for builders, with legal checks and clear documentation.</p>
+    <div class="hero-actions"><a class="btn btn-light" href="contact.html?topic=Real%20estate">Get a free consultation <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a><a class="btn btn-outline-light" href="https://wa.me/8801818120900" target="_blank" rel="noopener"><i class="fa-brands fa-whatsapp" aria-hidden="true"></i> WhatsApp</a></div>
   </div>
 </section>
 
+<section class="section tint"><div class="container">
+  <div class="section-head reveal"><p class="eyebrow">What we offer</p><h2>Our real estate services</h2></div>
+  <div class="grid grid-3"><article class="f-card reveal is-feature" style="--d:0.0s">
+  <span class="ic"><i class="fa-solid fa-map-location-dot" aria-hidden="true"></i></span>
+  <h3>Land Share Project</h3><p>Vetted joint land-development opportunities with transparent share ownership.</p>
+</article><article class="f-card reveal" style="--d:0.08s">
+  <span class="ic"><i class="fa-solid fa-house-chimney" aria-hidden="true"></i></span>
+  <h3>Apartment Consultancy</h3><p>End-to-end apartment buying guidance: legal checks, pricing and negotiation.</p>
+</article><article class="f-card reveal" style="--d:0.16s">
+  <span class="ic"><i class="fa-solid fa-helmet-safety" aria-hidden="true"></i></span>
+  <h3>Builders Consultancy</h3><p>Advice for builders and developers on planning, compliance and sales.</p>
+</article></div>
+</div></section>
+<section class="section"><div class="container split">
+  <div class="reveal"><p class="eyebrow">Why Khoozo</p><h2>Now open: Premium Land Share, Uttara</h2><p>A joint land-development opportunity in Sector 17, Uttara, Dhaka, planned for modern residential use with transparent share ownership and full legal documentation. Booking is open, with flexible share sizes.</p><ul class="check-list"><li><i class="fa-solid fa-check" aria-hidden="true"></i><span>Clear land title and legal verification</span></li><li><i class="fa-solid fa-check" aria-hidden="true"></i><span>Flexible share-based ownership</span></li><li><i class="fa-solid fa-check" aria-hidden="true"></i><span>Prime Uttara location, close to major roads</span></li><li><i class="fa-solid fa-check" aria-hidden="true"></i><span>A dedicated project consultant throughout</span></li></ul>
+    <a class="btn btn-primary" href="contact.html?topic=Real%20estate">Talk to us <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a></div>
+  <div class="reveal" style="--d:.1s"><div class="media-frame"><img src="assets/realestate/landshare-project.jpg" alt="Land share project in Sector 17, Uttara" loading="lazy" width="1200" height="800"></div></div>
+</div></section>
 
-<!-- ============================================================
-     PROJECTS SECTION
-     ============================================================ -->
-<section id="realestate-portfolio" class="section section-tint">
+<section class="section">
   <div class="container">
-    <div class="section-head reveal">
-      <p class="eyebrow">Khoozo Real Estate Portfolio</p>
-      <h2>Our real estate portfolio</h2>
-      <p>A look at what we're building right now, what we've delivered, and projects handed over to happy owners — with full transparency on features and investment.</p>
-    </div>
-
-    <!-- Featured property card -->
-    <article class="project-feature reveal">
-      <div class="project-media">
-        <img src="assets/realestate/landshare-project.jpg" alt="Premium Land Share Project — Sector 17, Uttara, Dhaka" class="project-photo" loading="lazy">
-        <span class="project-badge">Ongoing</span>
-      </div>
-
-      <div class="project-body">
-        <h3>Premium Land Share Project</h3>
-        <p class="project-location"><i class="fa-solid fa-location-dot" aria-hidden="true"></i> Sector 17, Uttara, Dhaka</p>
-        <p class="project-desc">A joint land-development opportunity in one of Uttara's most connected sectors — planned for modern residential use with transparent share ownership and full legal documentation.</p>
-
-        <div class="project-specs">
-          <div><dt>Location</dt><dd>Sector 17, Uttara, Dhaka</dd></div>
-          <div><dt>Project Type</dt><dd>Land Share / Residential</dd></div>
-          <div><dt>Status</dt><dd>Ongoing — Booking Open</dd></div>
-          <div><dt>Investment</dt><dd>Flexible share sizes — inquire for pricing</dd></div>
-        </div>
-
-        <h4 class="project-features-title">Key Features</h4>
-        <ul class="project-features">
-          <li><i class="fa-solid fa-check" aria-hidden="true"></i> Clear land title &amp; legal verification</li>
-          <li><i class="fa-solid fa-check" aria-hidden="true"></i> Flexible share-based ownership</li>
-          <li><i class="fa-solid fa-check" aria-hidden="true"></i> Prime Uttara location, close to major roads</li>
-          <li><i class="fa-solid fa-check" aria-hidden="true"></i> Dedicated project consultant throughout</li>
-        </ul>
-
-        <!-- Google Map placeholder — replace with a real embedded iframe using your Google Maps
-             embed URL for Sector 17, Uttara, Dhaka. Example:
-             <iframe src="https://www.google.com/maps/embed?pb=..." loading="lazy"></iframe> -->
-        <div class="map-placeholder">
-          <i class="fa-solid fa-map-location-dot" aria-hidden="true"></i>
-          <span>Google Map — Sector 17, Uttara, Dhaka<br><small>Embed map here</small></span>
-        </div>
-
-        <div class="project-actions">
-          <a class="btn btn-outline" href="property.html?id=landshare">View Details</a>
-          <a class="btn btn-primary" href="index.html#contact">Inquire About This Project <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
-        </div>
-      </div>
-    </article>
-
-    <!-- Portfolio grid -->
-    <div class="portfolio-grid">
-
-      <!-- 1. Completed -->
-      <article class="pcard reveal" data-project="greennest">
-        <div class="pcard-media">
-          <img src="assets/realestate/greennest-residency.jpg" alt="Green Nest Residency — Sector 11, Uttara, Dhaka" class="pcard-photo" loading="lazy">
-          <span class="pcard-badge b-completed">Completed</span>
-        </div>
-        <div class="pcard-body">
-          <h3>Green Nest Residency</h3>
-          <p class="project-location"><i class="fa-solid fa-location-dot" aria-hidden="true"></i> Sector 11, Uttara, Dhaka</p>
-          <p class="pcard-desc">A 10-storey residential building with 24 modern apartments, completed and fully occupied. Delivered on schedule with premium finishes throughout.</p>
-          <ul class="pcard-meta">
-            <li><span>Type</span> Residential Apartment</li>
-            <li><span>Units</span> 24 Apartments</li>
-            <li><span>Completed</span> 2023</li>
-          </ul>
-          <a class="btn btn-outline pcard-btn" href="property.html?id=greennest">View Details <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
-        </div>
-      </article>
-
-      <!-- 2. Completed -->
-      <article class="pcard reveal" data-project="skyline">
-        <div class="pcard-media">
-          <img src="assets/realestate/skyline-plaza.jpg" alt="Skyline Commercial Plaza — Mirpur DOHS, Dhaka" class="pcard-photo" loading="lazy">
-          <span class="pcard-badge b-completed">Completed</span>
-        </div>
-        <div class="pcard-body">
-          <h3>Skyline Commercial Plaza</h3>
-          <p class="project-location"><i class="fa-solid fa-location-dot" aria-hidden="true"></i> Mirpur DOHS, Dhaka</p>
-          <p class="pcard-desc">A mixed-use commercial complex with retail floors and office suites. Built to code with dedicated parking and 24/7 security infrastructure.</p>
-          <ul class="pcard-meta">
-            <li><span>Type</span> Commercial / Mixed-use</li>
-            <li><span>Area</span> 42,000 sq ft</li>
-            <li><span>Completed</span> 2022</li>
-          </ul>
-          <a class="btn btn-outline pcard-btn" href="property.html?id=skyline">View Details <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
-        </div>
-      </article>
-
-      <!-- 3. Ongoing -->
-      <article class="pcard reveal" data-project="horizon">
-        <div class="pcard-media">
-          <img src="assets/realestate/horizon-heights.jpg" alt="Horizon Heights — Bashundhara R/A, Dhaka" class="pcard-photo" loading="lazy">
-          <span class="pcard-badge b-ongoing">Ongoing</span>
-        </div>
-        <div class="pcard-body">
-          <h3>Horizon Heights</h3>
-          <p class="project-location"><i class="fa-solid fa-location-dot" aria-hidden="true"></i> Bashundhara R/A, Dhaka</p>
-          <p class="pcard-desc">A premium 14-storey apartment tower currently under construction. Structural work in progress, with limited early-bird bookings now open.</p>
-          <ul class="pcard-meta">
-            <li><span>Type</span> Residential Apartment</li>
-            <li><span>Units</span> 36 Apartments</li>
-            <li><span>Handover</span> Est. 2026</li>
-          </ul>
-          <a class="btn btn-outline pcard-btn" href="property.html?id=horizon">View Details <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
-        </div>
-      </article>
-
-      <!-- 4. Handed over -->
-      <article class="pcard reveal" data-project="serene">
-        <div class="pcard-media">
-          <img src="assets/realestate/serene-villas.jpg" alt="Serene Villas — Purbachal New Town, Dhaka" class="pcard-photo" loading="lazy">
-          <span class="pcard-badge b-handover">Handed Over</span>
-        </div>
-        <div class="pcard-body">
-          <h3>Serene Villas</h3>
-          <p class="project-location"><i class="fa-solid fa-location-dot" aria-hidden="true"></i> Purbachal New Town, Dhaka</p>
-          <p class="pcard-desc">A gated community of 8 luxury duplex villas — fully built, keys handed over, and now home to their proud owners with all documentation transferred.</p>
-          <ul class="pcard-meta">
-            <li><span>Type</span> Duplex Villas</li>
-            <li><span>Units</span> 8 Villas</li>
-            <li><span>Handed Over</span> 2024</li>
-          </ul>
-          <a class="btn btn-outline pcard-btn" href="property.html?id=serene">View Details <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
-        </div>
-      </article>
-
+    <div class="cta-band reveal">
+      <div><h2>Let's Build Something Better Together.</h2><p>Tell us what you need. A real person from our team will reply, usually within one business day.</p></div>
+      <div class="hero-actions"><a class="btn btn-light" href="contact.html">Contact Us <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a><a class="btn btn-outline-light" href="solutions.html">Explore Our Services</a></div>
     </div>
   </div>
 </section>
 
 </main>
-
-<!-- ============================================================
-     FOOTER
-     ============================================================ -->
-
 <footer class="footer">
   <div class="container footer-grid">
-    <div class="footer-brand">
-      <a href="index.html#home" class="brand">
-        <img class="brand-mark" src="assets/logo.png" alt="Khoozo logo" data-i18n-alt="a11y.logo">
-        <span class="brand-name"><span data-i18n="brand.name">Khoozo</span><em data-i18n="brand.tagline">One Place for Every Solution</em></span>
-      </a>
-      <p data-i18n="footer.tagline">Khoozo — the Khoozo App for getting tasks done nearby, and the Khoozo Shop for digital products and software.</p>
-      <div class="social-row">
-        <a href="https://www.facebook.com/khoozo" target="_blank" rel="noopener" aria-label="Facebook"><i class="fa-brands fa-facebook-f" aria-hidden="true"></i></a>
-        <a href="https://www.instagram.com/KhoozoDotCom" target="_blank" rel="noopener" aria-label="Instagram"><i class="fa-brands fa-instagram" aria-hidden="true"></i></a>
-        <a href="https://www.tiktok.com/@KhoozoDotCom" target="_blank" rel="noopener" aria-label="TikTok"><i class="fa-brands fa-tiktok" aria-hidden="true"></i></a>
-        <a href="https://t.me/KhoozoDotCom" target="_blank" rel="noopener" aria-label="Telegram"><i class="fa-brands fa-telegram" aria-hidden="true"></i></a>
-        <a href="https://www.linkedin.com/company/KhoozoDotCom" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in" aria-hidden="true"></i></a>
-        <a href="https://wa.me/8801818120900" target="_blank" rel="noopener" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp" aria-hidden="true"></i></a>
-      </div>
+    <div>
+      <a class="brand" href="index.html"><img src="assets/logo.png" alt="" width="42" height="42"><b>Khoozo</b></a>
+      <p>One brand, multiple solutions: technology, digital products and business services that make everyday life simpler and help businesses grow.</p>
+      <div class="socials"><a href="https://www.facebook.com/khoozo" target="_blank" rel="noopener" aria-label="Facebook"><i class="fa-brands fa-facebook-f" aria-hidden="true"></i></a><a href="https://www.instagram.com/KhoozoDotCom" target="_blank" rel="noopener" aria-label="Instagram"><i class="fa-brands fa-instagram" aria-hidden="true"></i></a><a href="https://www.tiktok.com/@KhoozoDotCom" target="_blank" rel="noopener" aria-label="TikTok"><i class="fa-brands fa-tiktok" aria-hidden="true"></i></a><a href="https://t.me/KhoozoDotCom" target="_blank" rel="noopener" aria-label="Telegram"><i class="fa-brands fa-telegram" aria-hidden="true"></i></a><a href="https://www.linkedin.com/company/KhoozoDotCom" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in" aria-hidden="true"></i></a><a href="https://wa.me/8801818120900" target="_blank" rel="noopener" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp" aria-hidden="true"></i></a></div>
     </div>
-
     <div class="footer-col">
-      <h4 data-i18n="footer.quicklinks">Quick Links</h4>
-      <a href="index.html#home" data-i18n="nav.home">Home</a>
-      <a href="index.html#about" data-i18n="nav.about">About Us</a>
-      <a href="index.html#contact" data-i18n="nav.contact">Contact</a>
-      <!-- hidden for now: <a href="team.html" data-i18n="footer.ourteam">Our Team</a> -->
+      <h4>Solutions</h4>
+      <a href="app.html">Khoozo App</a><a href="shop.html">Khoozo Shop</a><a href="it.html">IT &amp; Software</a><a href="travel.html">Travel &amp; Visa</a><a href="realestate.html">Real Estate</a><a href="training.html">Training &amp; Education</a>
     </div>
-
     <div class="footer-col">
-      <h4 data-i18n="footer.products">Our Products</h4>
-      <a href="project.html?id=khoozo" data-i18n="navbar.app">Khoozo App</a>
-      <a href="index.html#products" data-i18n="navbar.shop">Shop</a>
-      <a href="cart.html" data-i18n="footer.cart">Cart</a>
-      <a href="favorites.html" data-i18n="footer.favorites">Favorites</a>
-      <a href="https://topnews.khoozo.com/" target="_blank" rel="noopener" data-i18n="navbar.news">Top News</a>
-      <a href="https://blog.khoozo.com/" target="_blank" rel="noopener" data-i18n="navbar.blog">Blog</a>
+      <h4>Company</h4>
+      <a href="about.html">About Us</a>
+      <a href="projects.html">Projects</a>
+      <a href="contact.html">Contact</a>
+      <a href="https://topnews.khoozo.com/" target="_blank" rel="noopener">Top News</a>
+      <a href="https://blog.khoozo.com/" target="_blank" rel="noopener">Blog</a>
     </div>
-
     <div class="footer-col">
-      <h4 data-i18n="footer.company">Company</h4>
-      <!-- hidden for now: <a href="team.html" data-i18n="footer.ourteamfounder">Our Team &amp; Founder</a> -->
-      <a href="project.html?id=khoozo" data-i18n="footer.getapp">Get the App</a>
-      <a href="terms.html" data-i18n="footer.terms">Terms of Service</a>
-      <a href="privacy.html" data-i18n="footer.privacy">Privacy Policy</a>
-    </div>
-
-    <div class="footer-col">
-      <h4 data-i18n="footer.contact">Contact</h4>
-      <a href="tel:+8801818120900">+88 01818-120900</a>
-      <a href="mailto:support@khoozo.com">support@khoozo.com</a>
-      <span data-i18n="contact.office.value">Dhaka, Bangladesh</span>
+      <h4>Get in touch</h4>
+      <a href="tel:+8801818120900"><i class="fa-solid fa-phone" aria-hidden="true"></i>&nbsp; +88 01818-120900</a>
+      <a href="https://wa.me/8801818120900" target="_blank" rel="noopener"><i class="fa-brands fa-whatsapp" aria-hidden="true"></i>&nbsp; WhatsApp</a>
+      <a href="mailto:support@khoozo.com"><i class="fa-solid fa-envelope" aria-hidden="true"></i>&nbsp; support@khoozo.com</a>
+      <span><i class="fa-solid fa-location-dot" aria-hidden="true"></i>&nbsp; Dhaka, Bangladesh</span>
     </div>
   </div>
-
   <div class="container footer-bottom">
-    <p data-i18n="footer.rights">© 2026 Khoozo. All rights reserved.</p>
-    <div class="footer-controls">
-      <button class="theme-toggle" aria-label="Switch to dark mode" aria-pressed="false">
-        <i class="fa-solid fa-moon" aria-hidden="true"></i>
-        <i class="fa-solid fa-sun" aria-hidden="true"></i>
-      </button>
-      <div class="lang-toggle" role="group" aria-label="Language" data-i18n-aria="a11y.lang">
-        <button type="button" data-lang-btn="en" class="is-active">EN</button>
-        <button type="button" data-lang-btn="bn">বাং</button>
-      </div>
-    </div>
-    <a class="to-top" href="#main"><span data-i18n="footer.backtotop">Back to top</span> <i class="fa-solid fa-arrow-up" aria-hidden="true"></i></a>
+    <span>© <span data-year>2026</span> Khoozo. All rights reserved.</span>
+    <span><a href="privacy.html">Privacy Policy</a><a href="terms.html">Terms &amp; Conditions</a></span>
   </div>
 </footer>
-
-<!-- ============================================================
-     FLOATING ACTION BUTTONS
-     ============================================================ -->
-<div class="fab-stack">
-  <a class="fab fab-whatsapp" href="https://wa.me/8801818120900" target="_blank" rel="noopener" aria-label="Chat on WhatsApp" data-i18n-aria="a11y.wa">
-    <i class="fa-brands fa-whatsapp" aria-hidden="true"></i>
-  </a>
-  <a class="fab fab-messenger" href="https://m.me/" target="_blank" rel="noopener" aria-label="Chat on Messenger" data-i18n-aria="a11y.msgr">
-    <i class="fa-brands fa-facebook-messenger" aria-hidden="true"></i>
-  </a>
-  <a class="fab fab-call" href="tel:+8801818120900" aria-label="Call us" data-i18n-aria="a11y.call">
-    <i class="fa-solid fa-phone" aria-hidden="true"></i>
-  </a>
-  <a class="fab fab-email" href="mailto:support@khoozo.com" aria-label="Email us" data-i18n-aria="a11y.email">
-    <i class="fa-solid fa-envelope" aria-hidden="true"></i>
-  </a>
-</div>
-
-<button class="back-to-top" id="backToTop" aria-label="Back to top" data-i18n-aria="a11y.top">
-  <i class="fa-solid fa-arrow-up" aria-hidden="true"></i>
-</button>
-
-<!-- ============================================================
-     SCRIPTS
-     ============================================================ -->
-<script src="js/i18n.js" defer></script>
-<script src="js/nav.js" defer></script>
-<script src="js/favorites.js" defer></script>
-<script src="js/products.js" defer></script>
-<script src="js/cart.js" defer></script>
-<script src="js/main.js" defer></script>
-<script src="js/animation.js" defer></script>
-<script src="js/auth.js" defer></script>
-<script src="js/catalog.js" defer></script>
+<a class="fab" href="https://wa.me/8801818120900" target="_blank" rel="noopener" aria-label="Chat with Khoozo on WhatsApp"><i class="fa-brands fa-whatsapp" aria-hidden="true"></i></a>
+<script src="js/site.js" defer></script>
 </body>
 </html>

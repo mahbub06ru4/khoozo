@@ -1,543 +1,211 @@
 <!DOCTYPE html>
-<html lang="en" data-theme="light">
+<html lang="en" class="no-js">
 <head>
-<!-- ============================================================
-     Khoozo — index.html
-     Static single-page site. Pure HTML5 + CSS3 + Vanilla JS.
-     No frameworks, no build step. GitHub Pages ready.
-     ============================================================ -->
 <meta charset="UTF-8">
-<!-- ============ GOOGLE ADSENSE ============ -->
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Khoozo — One Brand. Multiple Solutions.</title>
+<meta name="description" content="Khoozo brings together the Khoozo App, the Khoozo Shop, IT and software development, travel and visa services, real estate and training, all under one brand in Bangladesh.">
+<link rel="canonical" href="https://www.khoozo.com/">
+<meta name="theme-color" content="#2563EB">
 <meta name="google-adsense-account" content="ca-pub-8779372289272533">
-<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8779372289272533"
-     crossorigin="anonymous"></script>
-
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta http-equiv="X-UA-Compatible" content="IE=edge">
-
-<!-- ============ PRIMARY SEO ============ -->
-<title>Khoozo — Khoozo App &amp; Digital Shop | Dhaka, Bangladesh</title>
-<meta name="description" content="Khoozo App: post a task and get offers from people near you. Khoozo Shop: PDF guides, practice apps and software, paid with bKash, plus land share projects.">
-<meta name="keywords" content="Khoozo, Khoozo app, খুঁজো, local services app Bangladesh, post a task, hire nearby, digital products Bangladesh, PDF guides, software, bKash">
-<meta name="author" content="Md. Mahbubur Rahman — Khoozo">
-<meta name="robots" content="index, follow">
-<link rel="canonical" href="https://mahbub06ru4.github.io/khoozo/">
-<meta name="theme-color" content="#9E1B1B">
-
-<!-- ============ OPEN GRAPH ============ -->
 <meta property="og:type" content="website">
-<meta property="og:url" content="https://mahbub06ru4.github.io/khoozo/">
 <meta property="og:site_name" content="Khoozo">
-<meta property="og:title" content="Khoozo — Khoozo App &amp; Digital Shop">
-<meta property="og:description" content="Post a task and get offers nearby on the Khoozo App, or shop digital guides, apps and software.">
-<meta property="og:image" content="https://mahbub06ru4.github.io/khoozo/assets/logo.png">
+<meta property="og:url" content="https://www.khoozo.com/">
+<meta property="og:title" content="Khoozo — One Brand. Multiple Solutions.">
+<meta property="og:description" content="Khoozo brings together the Khoozo App, the Khoozo Shop, IT and software development, travel and visa services, real estate and training, all under one brand in Bangladesh.">
+<meta property="og:image" content="https://www.khoozo.com/assets/logo.png">
 <meta property="og:locale" content="en_US">
-
-<!-- ============ TWITTER CARD ============ -->
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Khoozo — Khoozo App &amp; Digital Shop">
-<meta name="twitter:description" content="Post a task and get offers nearby on the Khoozo App, or shop digital guides, apps and software.">
-<meta name="twitter:image" content="https://mahbub06ru4.github.io/khoozo/assets/logo.png">
-
-<!-- ============ FAVICON & MANIFEST ============ -->
+<meta name="twitter:title" content="Khoozo — One Brand. Multiple Solutions.">
+<meta name="twitter:description" content="Khoozo brings together the Khoozo App, the Khoozo Shop, IT and software development, travel and visa services, real estate and training, all under one brand in Bangladesh.">
+<meta name="twitter:image" content="https://www.khoozo.com/assets/logo.png">
 <link rel="icon" type="image/png" href="assets/logo.png">
 <link rel="apple-touch-icon" href="assets/logo.png">
 <link rel="manifest" href="manifest.json">
-
-<!-- ============ FONTS (Google Fonts — permitted external dependency) ============ -->
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600;9..144,700&family=Inter:wght@400;500;600;700;800&family=IBM+Plex+Mono:wght@400;500;600&family=Hind+Siliguri:wght@400;500;600;700&display=swap" rel="stylesheet">
-
-<!-- ============ FONT AWESOME (permitted external dependency) ============ -->
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
-
-<!-- ============ STYLES ============ -->
-<link rel="stylesheet" href="css/style.css">
-<link rel="stylesheet" href="css/responsive.css">
-<link rel="stylesheet" href="css/animation.css">
-<link rel="stylesheet" href="css/products.css">
-
-<!-- ============ STRUCTURED DATA (schema.org JSON-LD) ============ -->
+<link rel="stylesheet" href="css/site.css">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8779372289272533" crossorigin="anonymous"></script>
 <script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "Organization",
-  "name": "Khoozo",
-  "alternateName": "খুঁজো",
-  "url": "https://mahbub06ru4.github.io/khoozo/",
-  "logo": "https://mahbub06ru4.github.io/khoozo/assets/logo.png",
-  "image": "https://mahbub06ru4.github.io/khoozo/assets/logo.png",
-  "description": "Khoozo runs the Khoozo App, a local marketplace for posting tasks and getting offers nearby, and the Khoozo Shop for digital products and software. Based in Dhaka, Bangladesh.",
-  "telephone": "+880-1818-120900",
-  "email": "support@khoozo.com",
-  "address": {
-    "@type": "PostalAddress",
-    "addressLocality": "Dhaka",
-    "addressCountry": "BD"
-  },
-  "areaServed": "Bangladesh",
-  "founder": {
-    "@type": "Person",
-    "name": "Md. Mahbubur Rahman",
-    "jobTitle": "Founder"
-  },
-  "sameAs": [
-    "https://www.facebook.com/khoozo",
-    "https://www.instagram.com/KhoozoDotCom",
-    "https://www.tiktok.com/@KhoozoDotCom",
-    "https://t.me/KhoozoDotCom",
-    "https://www.linkedin.com/company/KhoozoDotCom"
-  ],
-  "makesOffer": [
-    { "@type": "Offer", "itemOffered": { "@type": "SoftwareApplication", "name": "Khoozo App", "operatingSystem": "Android", "applicationCategory": "LifestyleApplication" } },
-    { "@type": "Offer", "itemOffered": { "@type": "Product", "name": "Khoozo Shop digital products" } }
-  ]
-}
+{"@context":"https://schema.org","@type":"Organization","name":"Khoozo","alternateName":"খুঁজো","url":"https://www.khoozo.com/","logo":"https://www.khoozo.com/assets/logo.png",
+"description":"Khoozo is a multi-service technology and digital business brand in Dhaka, Bangladesh: the Khoozo App, the Khoozo Shop, IT and software development, travel and visa services, real estate and training.",
+"telephone":"+880-1818-120900","email":"support@khoozo.com","address":{"@type":"PostalAddress","addressLocality":"Dhaka","addressCountry":"BD"},
+"areaServed":"Bangladesh","sameAs":["https://www.facebook.com/khoozo","https://www.instagram.com/KhoozoDotCom","https://www.tiktok.com/@KhoozoDotCom","https://t.me/KhoozoDotCom","https://www.linkedin.com/company/KhoozoDotCom"]}
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"WebSite","name":"Khoozo","url":"https://www.khoozo.com/"}
 </script>
 </head>
 <body>
-
-<!-- ============================================================
-     PRELOADER
-     ============================================================ -->
-<div class="preloader" id="preloader" aria-hidden="true">
-  <div class="preloader-mark" data-i18n="brand.name">Khoozo</div>
-  <div class="preloader-bar"><span></span></div>
-</div>
-
-<!-- ============================================================
-     SCROLL PROGRESS BAR
-     ============================================================ -->
-<div class="scroll-progress" id="scrollProgress" aria-hidden="true"><span id="scrollProgressFill"></span></div>
-
-<a class="skip-link" href="#home" data-i18n="a11y.skip">Skip to content</a>
-
-<!-- ============================================================
-     HEADER / STICKY NAVIGATION
-     ============================================================ -->
-<header class="site-header" id="siteHeader">
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header">
   <div class="container header-inner">
-    <a href="#home" class="brand">
-      <img class="brand-mark" src="assets/logo.png" alt="Khoozo logo" data-i18n-alt="a11y.logo">
-      <span class="brand-name"><span data-i18n="brand.name">Khoozo</span><em data-i18n="brand.tagline">One Place for Every Solution</em></span>
-    </a>
-
-    <nav class="nav" id="mainNav" aria-label="Primary navigation" data-i18n-aria="a11y.nav">
-      <a href="#home" data-nav data-i18n="nav.home">Home</a>
-      <a href="project.html?id=khoozo" data-nav-app data-i18n="navbar.app">Khoozo App</a>
-      <a href="#products" data-nav data-nav-shop data-i18n="navbar.shop">Shop</a>
-      <a href="ecommerce.html" data-nav-ecom data-i18n="navbar.ecommerce">E-commerce</a>
-      <a href="https://topnews.khoozo.com/" class="nav-ext" target="_blank" rel="noopener" data-i18n="navbar.news">Top News</a>
-      <a href="https://blog.khoozo.com/" class="nav-ext" target="_blank" rel="noopener" data-i18n="navbar.blog">Blog</a>
-      <a href="#about" data-nav data-i18n="nav.about">About Us</a>
-      <a href="#contact" class="btn btn-sm btn-primary nav-contact" data-nav data-i18n="nav.contact">Contact</a>
+    <a class="brand" href="index.html" aria-label="Khoozo home"><img src="assets/logo.png" alt="" width="42" height="42"><b>Khoozo</b></a>
+    <nav class="nav" id="mainNav" aria-label="Main">
+      <a href="index.html" aria-current="page">Home</a>
+      <div class="nav-drop">
+        <button type="button" aria-expanded="false" aria-controls="megaMenu">Our Solutions <i class="fa-solid fa-chevron-down" aria-hidden="true"></i></button>
+        <div class="mega" id="megaMenu">
+          <a href="app.html"><span class="mi"><i class="fa-solid fa-magnifying-glass-location" aria-hidden="true"></i></span><span><b>Khoozo App</b><small>Post a task, get offers from people nearby</small></span></a><a href="shop.html"><span class="mi"><i class="fa-solid fa-bag-shopping" aria-hidden="true"></i></span><span><b>Khoozo Shop</b><small>Digital products, software and courses</small></span></a><a href="it.html"><span class="mi"><i class="fa-solid fa-laptop-code" aria-hidden="true"></i></span><span><b>IT &amp; Software</b><small>Websites, apps and custom software</small></span></a><a href="travel.html"><span class="mi"><i class="fa-solid fa-plane-departure" aria-hidden="true"></i></span><span><b>Travel &amp; Visa</b><small>Tickets, visas and holiday packages</small></span></a><a href="realestate.html"><span class="mi"><i class="fa-solid fa-building" aria-hidden="true"></i></span><span><b>Real Estate</b><small>Land share and property consultancy</small></span></a><a href="training.html"><span class="mi"><i class="fa-solid fa-graduation-cap" aria-hidden="true"></i></span><span><b>Training &amp; Education</b><small>Career courses with a certificate</small></span></a>
+          <div class="mega-foot"><span>Not sure which fits? We'll point you the right way.</span><a class="link-arrow" href="solutions.html">All solutions <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a></div>
+        </div>
+      </div>
+      <a href="app.html">Khoozo App</a>
+      <a href="shop.html">Shop</a>
+      <a href="projects.html">Projects</a>
+      <a href="about.html">About Us</a>
+      <a href="contact.html">Contact</a>
+      <div class="nav-mobile-foot">
+        <a class="btn btn-primary" href="https://shop.khoozo.com" target="_blank" rel="noopener">Visit Khoozo Shop <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i></a>
+        <a class="btn btn-ghost" href="https://wa.me/8801818120900" target="_blank" rel="noopener"><i class="fa-brands fa-whatsapp" aria-hidden="true"></i> WhatsApp us</a>
+      </div>
     </nav>
-
-    <div class="header-actions">
-      <a class="cart-toggle fav-toggle" href="favorites.html" aria-label="Favorites" data-i18n-aria="a11y.fav">
-        <i class="fa-solid fa-heart" aria-hidden="true"></i>
-        <span class="fav-badge is-hidden">0</span>
-      </a>
-      <a class="cart-toggle" href="cart.html" aria-label="View cart" data-i18n-aria="a11y.cart">
-        <i class="fa-solid fa-cart-shopping" aria-hidden="true"></i>
-        <span class="cart-badge is-hidden">0</span>
-      </a>
-      <a class="cart-toggle account-toggle" href="login.html" aria-label="Log in" data-i18n-aria="a11y.login">
-        <i class="fa-solid fa-user" aria-hidden="true"></i>
-      </a>
-      <button class="burger" id="burger" aria-label="Open menu" data-i18n-aria="a11y.menu.open" aria-expanded="false" aria-controls="mainNav">
-        <span></span><span></span><span></span>
-      </button>
+    <div class="header-cta">
+      <a class="btn btn-primary btn-sm" href="https://shop.khoozo.com" target="_blank" rel="noopener">Visit Shop <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i></a>
     </div>
+    <button class="burger" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mainNav"><span></span><span></span><span></span></button>
   </div>
 </header>
-
+<div class="nav-scrim" aria-hidden="true"></div>
 <main id="main">
+<section class="hero" id="home">
+  <div class="hero-blob" aria-hidden="true"></div>
+  <span class="hero-dot d1" aria-hidden="true"></span><span class="hero-dot d2" aria-hidden="true"></span><span class="hero-dot d3" aria-hidden="true"></span><span class="hero-dot d4" aria-hidden="true"></span>
+  <div class="container hero-grid">
+    <div class="reveal">
+      <p class="eyebrow">Khoozo · Dhaka, Bangladesh</p>
+      <h1>One Brand.<br><span class="grad-text">Multiple Solutions.</span></h1>
+      <p class="lede">Discover smarter technology, digital products and business solutions with Khoozo, designed to simplify your everyday life and help businesses grow.</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="solutions.html">Explore Our Solutions <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+        <a class="btn btn-ghost" href="shop.html"><i class="fa-solid fa-bag-shopping" aria-hidden="true"></i> Discover Khoozo Shop</a>
+      </div>
+      <div class="hero-chips"><span><i class="fa-solid fa-mobile-screen" aria-hidden="true"></i> Khoozo App</span><span><i class="fa-solid fa-laptop-code" aria-hidden="true"></i> Software</span><span><i class="fa-solid fa-plane" aria-hidden="true"></i> Travel</span><span><i class="fa-solid fa-building" aria-hidden="true"></i> Real Estate</span><span><i class="fa-solid fa-graduation-cap" aria-hidden="true"></i> Training</span></div>
+    </div>
+    <div class="phones reveal" style="--d:.15s" aria-hidden="true">
+      <div class="phone p2"><img src="assets/app/showcase/13-explore.jpg" alt="" width="390" height="845"></div>
+      <div class="phone p3"><img src="assets/app/showcase/08-compare-offers.jpg" alt="" width="390" height="845" loading="lazy"></div>
+      <div class="phone p1"><img src="assets/app/showcase/01-home.jpg" alt="" width="390" height="845"></div>
+      <div class="float-card f1"><i class="fa-solid fa-hand-holding-heart"></i><span>Get help nearby<small>Post a task, compare offers</small></span></div>
+      <div class="float-card f2"><i class="fa-solid fa-shield-halved"></i><span>Every post reviewed<small>Numbers stay private</small></span></div>
+    </div>
+  </div>
+</section>
 
-<!-- ============================================================
-     PROMO BANNERS (first thing on the page — Khoozo app adverts)
-     Images: assets/promo/<n>-<en|bn>-<wide|tall>.jpg, built by
-     khoozo_reference_materials/banner_builder/promo_build.py.
-     js/main.js swaps them to the current language and runs the slider.
-     ============================================================ -->
-<section id="promo" class="promo">
+<section class="section tint" id="solutions">
   <div class="container">
-    <div class="promo-slider" id="promoSlider" role="region" aria-roledescription="carousel" aria-label="Khoozo app" data-i18n-aria="a11y.promo">
-      <div class="promo-track">
-        <a class="promo-slide is-active" href="project.html?id=khoozo" data-slide="1" aria-hidden="false">
-          <picture>
-            <source media="(max-width: 640px)" srcset="assets/promo/1-en-tall.jpg" width="900" height="1000">
-            <img src="assets/promo/1-en-wide.jpg" data-i18n-alt="promo.alt.1" alt="Khoozo app — post a task, get offers nearby" width="1600" height="560">
-          </picture>
-        </a>
-        <a class="promo-slide" href="project.html?id=khoozo" data-slide="2" aria-hidden="true" tabindex="-1">
-          <picture>
-            <source media="(max-width: 640px)" srcset="assets/promo/2-en-tall.jpg" width="900" height="1000">
-            <img src="assets/promo/2-en-wide.jpg" data-i18n-alt="promo.alt.2" alt="Khoozo app — earn by helping people nearby" width="1600" height="560" loading="lazy">
-          </picture>
-        </a>
-        <a class="promo-slide" href="project.html?id=khoozo" data-slide="3" aria-hidden="true" tabindex="-1">
-          <picture>
-            <source media="(max-width: 640px)" srcset="assets/promo/3-en-tall.jpg" width="900" height="1000">
-            <img src="assets/promo/3-en-wide.jpg" data-i18n-alt="promo.alt.3" alt="Khoozo app — every post reviewed, numbers stay private" width="1600" height="560" loading="lazy">
-          </picture>
-        </a>
-        <a class="promo-slide" href="project.html?id=khoozo" data-slide="4" aria-hidden="true" tabindex="-1">
-          <picture>
-            <source media="(max-width: 640px)" srcset="assets/promo/4-en-tall.jpg" width="900" height="1000">
-            <img src="assets/promo/4-en-wide.jpg" data-i18n-alt="promo.alt.4" alt="Khoozo app — travel, real estate and more in one app" width="1600" height="560" loading="lazy">
-          </picture>
-        </a>
-        <a class="promo-slide" href="project.html?id=khoozo" data-slide="5" aria-hidden="true" tabindex="-1">
-          <picture>
-            <source media="(max-width: 640px)" srcset="assets/promo/5-en-tall.jpg" width="900" height="1000">
-            <img src="assets/promo/5-en-wide.jpg" data-i18n-alt="promo.alt.5" alt="Khoozo app — Bangla or English, light or dark" width="1600" height="560" loading="lazy">
-          </picture>
-        </a>
-      </div>
-      <button type="button" class="promo-nav promo-prev" id="promoPrev" aria-label="Previous banner" data-i18n-aria="a11y.promo.prev"><i class="fa-solid fa-chevron-left" aria-hidden="true"></i></button>
-      <button type="button" class="promo-nav promo-next" id="promoNext" aria-label="Next banner" data-i18n-aria="a11y.promo.next"><i class="fa-solid fa-chevron-right" aria-hidden="true"></i></button>
-      <div class="promo-dots" id="promoDots"></div>
-      <div class="promo-progress" aria-hidden="true"><span id="promoBar"></span></div>
-    </div>
+    <div class="section-head reveal"><p class="eyebrow">Our Solutions</p><h2>Everything we do, under one brand</h2><p>Six divisions, one team and one standard: a clear scope, honest pricing and a single contact from start to finish.</p></div>
+    <div class="grid grid-3"><article class="f-card reveal is-feature" style="--d:0.0s"><span class="status live">Available</span>
+  <span class="ic"><i class="fa-solid fa-magnifying-glass-location" aria-hidden="true"></i></span>
+  <h3>Khoozo App</h3><p>A task marketplace for Bangladesh: post what you need and get offers from people nearby.</p><ul><li><i class="fa-solid fa-circle" aria-hidden="true"></i><span>Post tasks and service requests</span></li><li><i class="fa-solid fa-circle" aria-hidden="true"></i><span>Nearby people send offers</span></li><li><i class="fa-solid fa-circle" aria-hidden="true"></i><span>Earn by helping others</span></li></ul><a class="link-arrow" href="app.html">Learn more <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+</article><article class="f-card reveal" style="--d:0.08s"><span class="status soon">New store</span>
+  <span class="ic"><i class="fa-solid fa-bag-shopping" aria-hidden="true"></i></span>
+  <h3>Khoozo Shop</h3><p>Our online store for practical digital products, ready-made software and learning resources.</p><ul><li><i class="fa-solid fa-circle" aria-hidden="true"></i><span>Digital products and guides</span></li><li><i class="fa-solid fa-circle" aria-hidden="true"></i><span>Business software</span></li><li><i class="fa-solid fa-circle" aria-hidden="true"></i><span>Courses and learning packs</span></li></ul><a class="link-arrow" href="shop.html">Learn more <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+</article><article class="f-card reveal" style="--d:0.16s"><span class="status live">Available</span>
+  <span class="ic"><i class="fa-solid fa-laptop-code" aria-hidden="true"></i></span>
+  <h3>IT & Software Solutions</h3><p>Websites, mobile apps and custom business software, built by the team behind Khoozo's own products.</p><ul><li><i class="fa-solid fa-circle" aria-hidden="true"></i><span>Website development</span></li><li><i class="fa-solid fa-circle" aria-hidden="true"></i><span>Custom software</span></li><li><i class="fa-solid fa-circle" aria-hidden="true"></i><span>Business applications</span></li></ul><a class="link-arrow" href="it.html">Learn more <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+</article><article class="f-card reveal" style="--d:0.0s"><span class="status live">Available</span>
+  <span class="ic"><i class="fa-solid fa-plane-departure" aria-hidden="true"></i></span>
+  <h3>Travel & Visa Services</h3><p>Air tickets, student visas and holiday packages, handled end to end by one contact.</p><ul><li><i class="fa-solid fa-circle" aria-hidden="true"></i><span>Flight booking</span></li><li><i class="fa-solid fa-circle" aria-hidden="true"></i><span>Visa assistance</span></li><li><i class="fa-solid fa-circle" aria-hidden="true"></i><span>Holiday packages</span></li></ul><a class="link-arrow" href="travel.html">Learn more <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+</article><article class="f-card reveal" style="--d:0.08s"><span class="status live">Available</span>
+  <span class="ic"><i class="fa-solid fa-building" aria-hidden="true"></i></span>
+  <h3>Real Estate</h3><p>Land share opportunities and property consultancy, with legal checks and clear documentation.</p><ul><li><i class="fa-solid fa-circle" aria-hidden="true"></i><span>Land share project</span></li><li><i class="fa-solid fa-circle" aria-hidden="true"></i><span>Apartment consultancy</span></li><li><i class="fa-solid fa-circle" aria-hidden="true"></i><span>Builders consultancy</span></li></ul><a class="link-arrow" href="realestate.html">Learn more <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+</article><article class="f-card reveal" style="--d:0.16s"><span class="status live">Available</span>
+  <span class="ic"><i class="fa-solid fa-graduation-cap" aria-hidden="true"></i></span>
+  <h3>Training & Education</h3><p>Instructor-led career courses in app and web development, visa processing and air ticketing.</p><ul><li><i class="fa-solid fa-circle" aria-hidden="true"></i><span>Live and recorded classes</span></li><li><i class="fa-solid fa-circle" aria-hidden="true"></i><span>Project-based learning</span></li><li><i class="fa-solid fa-circle" aria-hidden="true"></i><span>Certificate on completion</span></li></ul><a class="link-arrow" href="training.html">Learn more <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+</article></div>
   </div>
 </section>
 
-<!-- ============================================================
-     HERO: two clear choices — the Khoozo App and the Shop
-     ============================================================ -->
-<section id="home" class="hero hero-gates">
-  <div class="hero-bg" aria-hidden="true">
-    <div class="floating-shape shape-1"></div>
-    <div class="floating-shape shape-2"></div>
-  </div>
-
+<section class="section" id="products">
   <div class="container">
-    <div class="gates-head reveal">
-      <p class="eyebrow" data-i18n="hero.eyebrow">Dhaka, Bangladesh · Khoozo App &amp; Digital Shop</p>
-      <h1 data-i18n="hero.h1">Get help nearby. Learn and grow online.</h1>
-      <p class="lede" data-i18n="hero.lede">Post a task and get offers from people near you on the Khoozo App, or pick up practical guides, apps and software in the Khoozo Shop.</p>
-    </div>
-
-    <div class="gate-grid">
-      <article class="gate gate-app reveal">
-        <div class="gate-body">
-          <span class="gate-icon"><i class="fa-solid fa-magnifying-glass-location" aria-hidden="true"></i></span>
-          <p class="gate-kicker" data-i18n="gate.app.kicker">I need help, or I want to earn</p>
-          <h2 data-i18n="navbar.app">Khoozo App</h2>
-          <p data-i18n="gate.app.p">Post what you need, get offers from people nearby and hire the one you trust — or send offers and earn by helping others.</p>
-          <ul class="gate-points">
-            <li><i class="fa-solid fa-user-shield" aria-hidden="true"></i> <span data-i18n="gate.app.pt1">Every post reviewed</span></li>
-            <li><i class="fa-solid fa-mask" aria-hidden="true"></i> <span data-i18n="gate.app.pt2">Phone numbers stay private</span></li>
-            <li><i class="fa-solid fa-language" aria-hidden="true"></i> <span data-i18n="gate.app.pt3">Bangla &amp; English</span></li>
-          </ul>
-          <div class="gate-actions">
-            <a class="store-badge" href="https://play.google.com/store/apps/details?id=com.khoozo.app" target="_blank" rel="noopener" aria-label="Get Khoozo on Google Play" data-i18n-aria="a11y.play">
-              <i class="fa-brands fa-google-play" aria-hidden="true"></i>
-              <span class="store-badge-text"><small data-i18n="app.getiton">Get it on</small><strong data-i18n="app.googleplay">Google Play</strong></span>
-            </a>
-            <a class="btn btn-outline" href="project.html?id=khoozo"><span data-i18n="gate.app.more">See how it works</span> <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
-          </div>
-        </div>
-        <div class="gate-media" aria-hidden="true">
-          <img class="gate-phone gate-phone-back" src="assets/app/showcase/08-compare-offers.jpg" alt="" loading="lazy">
-          <img class="gate-phone" src="assets/app/showcase/01-home.jpg" alt="">
-        </div>
-      </article>
-
-      <article class="gate gate-shop reveal">
-        <div class="gate-body">
-          <span class="gate-icon"><i class="fa-solid fa-bag-shopping" aria-hidden="true"></i></span>
-          <p class="gate-kicker" data-i18n="gate.shop.kicker">I want to learn or buy software</p>
-          <h2 data-i18n="gate.shop.h">Khoozo Shop</h2>
-          <p data-i18n="gate.shop.p">PDF guides, practice apps and software for jobs, study and business — as a digital pack, or with a live course.</p>
-          <ul class="gate-points">
-            <li><i class="fa-solid fa-bolt" aria-hidden="true"></i> <span data-i18n="gate.shop.pt1">Fast delivery on WhatsApp &amp; email</span></li>
-            <li><i class="fa-solid fa-layer-group" aria-hidden="true"></i> <span data-i18n="gate.shop.pt2">Pack or combo with live course</span></li>
-            <li><i class="fa-solid fa-shield-halved" aria-hidden="true"></i> <span data-i18n="gate.shop.pt3">Pay with bKash</span></li>
-          </ul>
-          <div class="gate-actions">
-            <a class="btn btn-primary" href="#products"><span data-i18n="gate.shop.cta">Visit the Shop</span> <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
-            <a class="btn btn-outline" href="cart.html"><i class="fa-solid fa-cart-shopping" aria-hidden="true"></i> <span data-i18n="footer.cart">Cart</span></a>
-          </div>
-        </div>
-        <div class="gate-tiles" aria-hidden="true">
-          <span><i class="fa-solid fa-file-pdf"></i><b data-i18n="gate.tile.pdf">PDF guides</b></span>
-          <span><i class="fa-solid fa-mobile-screen-button"></i><b data-i18n="gate.tile.app">Practice apps</b></span>
-          <span><i class="fa-solid fa-laptop-code"></i><b data-i18n="gate.tile.sw">Software</b></span>
-          <span><i class="fa-solid fa-chalkboard-user"></i><b data-i18n="gate.tile.course">Live courses</b></span>
-        </div>
-      </article>
-    </div>
+    <div class="section-head reveal"><p class="eyebrow">From the Khoozo Shop</p><h2>Featured products &amp; software</h2><p>Practical guides, apps and ready-made software for jobs, study and business, available in our online store.</p></div>
+    <div class="grid grid-3" id="featuredProducts" data-ids="school-management-software,english-booster,cnf-backoffice-system,kids-brain-booster,ats-cv-vault,fcommerce-business-toolkit"></div>
+    <div class="center" style="margin-top:40px"><a class="btn btn-primary" href="https://shop.khoozo.com" target="_blank" rel="noopener">Visit Khoozo Shop <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i></a></div>
   </div>
 </section>
 
-<!-- ============================================================
-     KHOOZO DIGITAL PRODUCTS (cards rendered by js/products.js)
-     ============================================================ -->
-<section id="products" class="section">
+<section class="section tint">
   <div class="container">
-    <div class="section-head reveal">
-      <p class="eyebrow" data-i18n="dp.eyebrow">Khoozo Digital Products</p>
-      <h2 data-i18n="dp.h">Guides, apps, software and courses</h2>
-      <p data-i18n="dp.p">Download practical PDF guides and practice apps, get ready-made software for your business, or invest in a land share. Digital products are paid with bKash; for software and land share, contact us directly.</p>
-    </div>
-    <div class="dp-grid" id="productGrid"></div>
-  </div>
-</section>
-
-<!-- ============================================================
-     ABOUT SECTION
-     ============================================================ -->
-<section id="about" class="section">
-  <div class="container about-grid">
-    <div class="about-copy reveal">
-      <p class="eyebrow" data-i18n="about.eyebrow">About Khoozo</p>
-      <h2><span data-i18n="about.h2">One Place for Every Solution</span></h2>
-      <p data-i18n="about.p1">Khoozo started as a software team and has grown into a multi-service brand — IT and software, real estate, travel, training and digital products — because the same question kept coming up: why does a software sprint get a clearer plan than a property investment or a visa application?</p>
-      <p data-i18n="about.p2">So every division works the same way: a documented scope, an honest timeline, and a single accountable contact from first consultation to delivery — whichever solution you came for.</p>
-      <a class="btn btn-outline" href="#contact"><span data-i18n="about.cta">Talk to Us</span> <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
-    </div>
-
-    <div class="pillar-stack">
-      <article class="pillar-card reveal">
-        <span class="pillar-icon"><i class="fa-solid fa-bullseye" aria-hidden="true"></i></span>
-        <h3 data-i18n="about.mission.title">Our Mission</h3>
-        <p data-i18n="about.mission.body">To deliver honest, tech-enabled solutions across IT, real estate, visas, and travel — replacing guesswork with clear guidance at every step.</p>
-      </article>
-      <article class="pillar-card reveal">
-        <span class="pillar-icon"><i class="fa-solid fa-eye" aria-hidden="true"></i></span>
-        <h3 data-i18n="about.vision.title">Our Vision</h3>
-        <p data-i18n="about.vision.body">To become Bangladesh's favourite app for getting everyday tasks done, and a trusted shop for digital learning and software.</p>
-      </article>
-      <article class="pillar-card reveal">
-        <span class="pillar-icon"><i class="fa-solid fa-handshake" aria-hidden="true"></i></span>
-        <h3 data-i18n="about.commitment.title">Our Commitment</h3>
-        <p data-i18n="about.commitment.body">100% transparent pricing, documented timelines, and a direct line to a real specialist — never a call centre, never a black box.</p>
-      </article>
-    </div>
-  </div>
-
-  <div class="container about-extra">
-    <div class="about-why reveal">
-      <h3 data-i18n="about.why.h">Why Khoozo?</h3>
-      <ul>
-          <li><i class="fa-solid fa-layer-group" aria-hidden="true"></i><span data-i18n="about.why.1">IT, real estate, travel, training and digital products in one place</span></li>
-          <li><i class="fa-solid fa-bolt" aria-hidden="true"></i><span data-i18n="about.why.2">Fast digital delivery by WhatsApp and email</span></li>
-          <li><i class="fa-solid fa-shield-halved" aria-hidden="true"></i><span data-i18n="about.why.3">Easy payment with bKash</span></li>
-          <li><i class="fa-solid fa-headset" aria-hidden="true"></i><span data-i18n="about.why.4">Quick, friendly customer support</span></li>
-          <li><i class="fa-solid fa-rotate" aria-hidden="true"></i><span data-i18n="about.why.5">Products and courses updated regularly</span></li>
-          <li><i class="fa-solid fa-cart-shopping" aria-hidden="true"></i><span data-i18n="about.why.6">Simple, easy-to-use ordering</span></li>
-      </ul>
-    </div>
-    <div class="about-biz reveal">
-      <h3 data-i18n="about.biz.h">Business information</h3>
-      <dl>
-        <div><dt data-i18n="about.biz.name">Business name</dt><dd>Khoozo</dd></div>
-        <div><dt data-i18n="about.biz.phone">Phone / WhatsApp</dt><dd><a href="tel:+8801818120900">01818120900</a></dd></div>
-        <div><dt data-i18n="about.biz.email">Email</dt><dd><a href="mailto:support@khoozo.com">support@khoozo.com</a></dd></div>
-        <div><dt data-i18n="about.biz.web">Website</dt><dd><a href="https://www.khoozo.com">www.khoozo.com</a></dd></div>
-      </dl>
-      <p class="about-promise"><i class="fa-solid fa-handshake-angle" aria-hidden="true"></i> <span data-i18n="about.biz.promise">Trust, speed and quality — your satisfaction is our priority.</span></p>
+    <div class="section-head reveal"><p class="eyebrow">Why choose Khoozo?</p><h2>Practical technology, real support</h2></div>
+    <div class="grid grid-3">
+      <div class="why reveal" style="--d:0s"><span class="ic"><i class="fa-solid fa-layer-group" aria-hidden="true"></i></span><div><h3>Multiple solutions, one brand</h3><p>Software, travel, real estate, training and digital products from one team you already know.</p></div></div>
+      <div class="why reveal" style="--d:0.08s"><span class="ic"><i class="fa-solid fa-microchip" aria-hidden="true"></i></span><div><h3>Practical technology</h3><p>We build tools people use every day, like a POS for shops, a task app for neighbourhoods and software for schools.</p></div></div>
+      <div class="why reveal" style="--d:0.16s"><span class="ic"><i class="fa-solid fa-heart" aria-hidden="true"></i></span><div><h3>Customer-focused</h3><p>Every project starts with your goal. You get a clear scope and honest pricing before any work begins.</p></div></div>
+      <div class="why reveal" style="--d:0s"><span class="ic"><i class="fa-solid fa-rotate" aria-hidden="true"></i></span><div><h3>Always improving</h3><p>Our apps, products and courses are updated regularly based on what customers tell us.</p></div></div>
+      <div class="why reveal" style="--d:0.08s"><span class="ic"><i class="fa-solid fa-headset" aria-hidden="true"></i></span><div><h3>Dedicated support</h3><p>Talk to a real person on WhatsApp, phone or email, before and after you buy.</p></div></div>
+      <div class="why reveal" style="--d:0.16s"><span class="ic"><i class="fa-solid fa-language" aria-hidden="true"></i></span><div><h3>Bangla & English</h3><p>Our apps and products work in both languages, built for people and businesses in Bangladesh.</p></div></div>
     </div>
   </div>
 </section>
 
-<!-- ============================================================
-     CUSTOMER REVIEWS
-     ============================================================ -->
-<section id="reviews" class="section" hidden>
+<section class="section">
   <div class="container">
-    <div class="section-head">
-      <p class="eyebrow" data-i18n="testimonials.eyebrow">Client Voices</p>
-      <h2 data-i18n="testimonials.h2">What our clients say</h2>
-    </div>
-    <div class="review-slider" id="reviewSlider">
-      <button type="button" class="review-arrow" data-review-prev aria-label="Previous review" data-i18n-aria="a11y.review.prev"><i class="fa-solid fa-chevron-left" aria-hidden="true"></i></button>
-      <div class="review-track" tabindex="0">
-      </div>
-      <button type="button" class="review-arrow" data-review-next aria-label="Next review" data-i18n-aria="a11y.review.next"><i class="fa-solid fa-chevron-right" aria-hidden="true"></i></button>
-      <div class="review-dots"></div>
-    </div>
+    <div class="section-head reveal"><p class="eyebrow">Featured projects</p><h2>Software we have built</h2><p>From a retail POS to a full travel agency platform, here is some of our recent work.</p></div>
+    <div class="grid grid-3" id="projectGrid" data-limit="6"></div>
+    <div class="center" style="margin-top:40px"><a class="btn btn-ghost" href="projects.html">See all projects <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a></div>
   </div>
 </section>
 
-<!-- ============================================================
-     CONTACT SECTION
-     ============================================================ -->
-<section id="contact" class="section">
-  <div class="container contact-grid">
-    <div class="contact-info reveal">
-      <p class="eyebrow" data-i18n="contact.eyebrow">Get In Touch</p>
-      <h2 data-i18n="contact.h2">Let's start with a free consultation</h2>
-      <p data-i18n="contact.p">Tell us what you're planning — a product, a trip, a visa, or an investment — and a specialist will respond within one business day.</p>
-
-      <div class="contact-cards">
-        <a class="contact-card" href="tel:+8801818120900">
-          <span class="cc-icon"><i class="fa-solid fa-phone" aria-hidden="true"></i></span>
-          <span><span class="cc-label" data-i18n="contact.phone.label">Phone</span><strong>+88 01818-120900</strong></span>
-        </a>
-        <a class="contact-card" href="mailto:support@khoozo.com">
-          <span class="cc-icon"><i class="fa-solid fa-envelope" aria-hidden="true"></i></span>
-          <span><span class="cc-label" data-i18n="contact.email.label">Email</span><strong>support@khoozo.com</strong></span>
-        </a>
-        <div class="contact-card">
-          <span class="cc-icon"><i class="fa-solid fa-location-dot" aria-hidden="true"></i></span>
-          <span><span class="cc-label" data-i18n="contact.office.label">Office</span><strong data-i18n="contact.office.value">Dhaka, Bangladesh</strong></span>
-        </div>
-      </div>
+<section class="section tint">
+  <div class="container split">
+    <div class="reveal">
+      <p class="eyebrow">About Khoozo</p>
+      <h2>A software team that grew into a multi-service brand</h2>
+      <p>Khoozo started as a software team and grew into IT and software, real estate, travel, training and digital products, because we kept seeing the same problem: people deserve the same clear plan for a property or a visa as for a software project.</p>
+      <ul class="check-list"><li><i class="fa-solid fa-check" aria-hidden="true"></i><span><b>Mission:</b> honest, technology-enabled solutions that replace guesswork with clear guidance.</span></li><li><i class="fa-solid fa-check" aria-hidden="true"></i><span><b>Vision:</b> to become Bangladesh's favourite app for everyday tasks, and a trusted home for digital learning and software.</span></li><li><i class="fa-solid fa-check" aria-hidden="true"></i><span><b>Values:</b> transparency, reliability, respect for your time and continuous improvement.</span></li></ul>
+      <a class="btn btn-primary" href="about.html">More about us <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
     </div>
+    <div class="media-frame reveal" style="--d:.1s"><img src="assets/promo/1-en-wide.jpg" alt="Khoozo App: post a task and get offers nearby" loading="lazy" width="1600" height="560"></div>
+  </div>
+</section>
 
-    <form class="contact-form reveal" id="contactForm" novalidate>
-      <div class="field">
-        <input type="text" id="f-name" name="name" placeholder=" " required autocomplete="name">
-        <label for="f-name" data-i18n="contact.form.name">Your name</label>
-        <span class="field-error" data-i18n="contact.err.name">Please enter your name.</span>
-      </div>
-      <div class="field">
-        <input type="email" id="f-email" name="email" placeholder=" " required autocomplete="email">
-        <label for="f-email" data-i18n="contact.form.email">Email address</label>
-        <span class="field-error" data-i18n="contact.err.email">Please enter a valid email.</span>
-      </div>
-      <div class="field">
-        <input type="tel" id="f-phone" name="phone" placeholder=" " autocomplete="tel">
-        <label for="f-phone" data-i18n="contact.form.phone">Phone number (optional)</label>
-      </div>
-      <div class="field">
-        <select id="f-service" name="service" required>
-          <option value="" selected disabled hidden></option>
-          <option value="Khoozo App" data-i18n="contact.opt.app">Khoozo App</option>
-          <option value="Khoozo Shop" data-i18n="contact.opt.shop">Khoozo Shop / a digital product</option>
-          <option value="Custom software" data-i18n="contact.opt.custom">Custom software for my business</option>
-          <option value="Something else" data-i18n="contact.opt.other">Something else</option>
-        </select>
-        <label for="f-service" data-i18n="contact.form.service">I'm interested in…</label>
-        <span class="field-error" data-i18n="contact.err.service">Please choose a topic.</span>
-      </div>
-      <div class="field">
-        <textarea id="f-msg" name="message" rows="4" placeholder=" " required></textarea>
-        <label for="f-msg" data-i18n="contact.form.message">Your message</label>
-        <span class="field-error" data-i18n="contact.err.message">Please write a short message.</span>
-      </div>
-      <button type="submit" class="btn btn-primary btn-block">
-        <span data-i18n="contact.form.submit">Send Message</span> <i class="fa-solid fa-paper-plane" aria-hidden="true"></i>
-      </button>
-      <p class="form-status" id="formStatus" role="status" aria-live="polite"></p>
-    </form>
+<section class="section">
+  <div class="container">
+    <div class="cta-band reveal">
+      <div><h2>Let's Build Something Better Together.</h2><p>Tell us what you need. A real person from our team will reply, usually within one business day.</p></div>
+      <div class="hero-actions"><a class="btn btn-light" href="contact.html">Contact Us <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a><a class="btn btn-outline-light" href="solutions.html">Explore Our Services</a></div>
+    </div>
   </div>
 </section>
 
 </main>
-
-<!-- ============================================================
-     FOOTER
-     ============================================================ -->
-
 <footer class="footer">
   <div class="container footer-grid">
-    <div class="footer-brand">
-      <a href="#home" class="brand">
-        <img class="brand-mark" src="assets/logo.png" alt="Khoozo logo" data-i18n-alt="a11y.logo">
-        <span class="brand-name"><span data-i18n="brand.name">Khoozo</span><em data-i18n="brand.tagline">One Place for Every Solution</em></span>
-      </a>
-      <p data-i18n="footer.tagline">Khoozo — the Khoozo App for getting tasks done nearby, and the Khoozo Shop for digital products and software.</p>
-      <div class="social-row">
-        <a href="https://www.facebook.com/khoozo" target="_blank" rel="noopener" aria-label="Facebook"><i class="fa-brands fa-facebook-f" aria-hidden="true"></i></a>
-        <a href="https://www.instagram.com/KhoozoDotCom" target="_blank" rel="noopener" aria-label="Instagram"><i class="fa-brands fa-instagram" aria-hidden="true"></i></a>
-        <a href="https://www.tiktok.com/@KhoozoDotCom" target="_blank" rel="noopener" aria-label="TikTok"><i class="fa-brands fa-tiktok" aria-hidden="true"></i></a>
-        <a href="https://t.me/KhoozoDotCom" target="_blank" rel="noopener" aria-label="Telegram"><i class="fa-brands fa-telegram" aria-hidden="true"></i></a>
-        <a href="https://www.linkedin.com/company/KhoozoDotCom" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in" aria-hidden="true"></i></a>
-        <a href="https://wa.me/8801818120900" target="_blank" rel="noopener" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp" aria-hidden="true"></i></a>
-      </div>
+    <div>
+      <a class="brand" href="index.html"><img src="assets/logo.png" alt="" width="42" height="42"><b>Khoozo</b></a>
+      <p>One brand, multiple solutions: technology, digital products and business services that make everyday life simpler and help businesses grow.</p>
+      <div class="socials"><a href="https://www.facebook.com/khoozo" target="_blank" rel="noopener" aria-label="Facebook"><i class="fa-brands fa-facebook-f" aria-hidden="true"></i></a><a href="https://www.instagram.com/KhoozoDotCom" target="_blank" rel="noopener" aria-label="Instagram"><i class="fa-brands fa-instagram" aria-hidden="true"></i></a><a href="https://www.tiktok.com/@KhoozoDotCom" target="_blank" rel="noopener" aria-label="TikTok"><i class="fa-brands fa-tiktok" aria-hidden="true"></i></a><a href="https://t.me/KhoozoDotCom" target="_blank" rel="noopener" aria-label="Telegram"><i class="fa-brands fa-telegram" aria-hidden="true"></i></a><a href="https://www.linkedin.com/company/KhoozoDotCom" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in" aria-hidden="true"></i></a><a href="https://wa.me/8801818120900" target="_blank" rel="noopener" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp" aria-hidden="true"></i></a></div>
     </div>
-
     <div class="footer-col">
-      <h4 data-i18n="footer.quicklinks">Quick Links</h4>
-      <a href="#home" data-i18n="nav.home">Home</a>
-      <a href="#about" data-i18n="nav.about">About Us</a>
-      <a href="#contact" data-i18n="nav.contact">Contact</a>
-      <!-- hidden for now: <a href="team.html" data-i18n="footer.ourteam">Our Team</a> -->
+      <h4>Solutions</h4>
+      <a href="app.html">Khoozo App</a><a href="shop.html">Khoozo Shop</a><a href="it.html">IT &amp; Software</a><a href="travel.html">Travel &amp; Visa</a><a href="realestate.html">Real Estate</a><a href="training.html">Training &amp; Education</a>
     </div>
-
     <div class="footer-col">
-      <h4 data-i18n="footer.products">Our Products</h4>
-      <a href="project.html?id=khoozo" data-i18n="navbar.app">Khoozo App</a>
-      <a href="#products" data-i18n="navbar.shop">Shop</a>
-      <a href="cart.html" data-i18n="footer.cart">Cart</a>
-      <a href="favorites.html" data-i18n="footer.favorites">Favorites</a>
-      <a href="https://topnews.khoozo.com/" target="_blank" rel="noopener" data-i18n="navbar.news">Top News</a>
-      <a href="https://blog.khoozo.com/" target="_blank" rel="noopener" data-i18n="navbar.blog">Blog</a>
+      <h4>Company</h4>
+      <a href="about.html">About Us</a>
+      <a href="projects.html">Projects</a>
+      <a href="contact.html">Contact</a>
+      <a href="https://topnews.khoozo.com/" target="_blank" rel="noopener">Top News</a>
+      <a href="https://blog.khoozo.com/" target="_blank" rel="noopener">Blog</a>
     </div>
-
     <div class="footer-col">
-      <h4 data-i18n="footer.company">Company</h4>
-      <!-- hidden for now: <a href="team.html" data-i18n="footer.ourteamfounder">Our Team &amp; Founder</a> -->
-      <a href="project.html?id=khoozo" data-i18n="footer.getapp">Get the App</a>
-      <a href="terms.html" data-i18n="footer.terms">Terms of Service</a>
-      <a href="privacy.html" data-i18n="footer.privacy">Privacy Policy</a>
-    </div>
-
-    <div class="footer-col">
-      <h4 data-i18n="footer.contact">Contact</h4>
-      <a href="tel:+8801818120900">+88 01818-120900</a>
-      <a href="mailto:support@khoozo.com">support@khoozo.com</a>
-      <span data-i18n="contact.office.value">Dhaka, Bangladesh</span>
+      <h4>Get in touch</h4>
+      <a href="tel:+8801818120900"><i class="fa-solid fa-phone" aria-hidden="true"></i>&nbsp; +88 01818-120900</a>
+      <a href="https://wa.me/8801818120900" target="_blank" rel="noopener"><i class="fa-brands fa-whatsapp" aria-hidden="true"></i>&nbsp; WhatsApp</a>
+      <a href="mailto:support@khoozo.com"><i class="fa-solid fa-envelope" aria-hidden="true"></i>&nbsp; support@khoozo.com</a>
+      <span><i class="fa-solid fa-location-dot" aria-hidden="true"></i>&nbsp; Dhaka, Bangladesh</span>
     </div>
   </div>
-
   <div class="container footer-bottom">
-    <p data-i18n="footer.rights">© 2026 Khoozo. All rights reserved.</p>
-    <div class="footer-controls">
-      <button class="theme-toggle" aria-label="Switch to dark mode" aria-pressed="false">
-        <i class="fa-solid fa-moon" aria-hidden="true"></i>
-        <i class="fa-solid fa-sun" aria-hidden="true"></i>
-      </button>
-      <div class="lang-toggle" role="group" aria-label="Language" data-i18n-aria="a11y.lang">
-        <button type="button" data-lang-btn="en" class="is-active">EN</button>
-        <button type="button" data-lang-btn="bn">বাং</button>
-      </div>
-    </div>
-    <a class="to-top" href="#home"><span data-i18n="footer.backtotop">Back to top</span> <i class="fa-solid fa-arrow-up" aria-hidden="true"></i></a>
+    <span>© <span data-year>2026</span> Khoozo. All rights reserved.</span>
+    <span><a href="privacy.html">Privacy Policy</a><a href="terms.html">Terms &amp; Conditions</a></span>
   </div>
 </footer>
-
-<!-- ============================================================
-     FLOATING ACTION BUTTONS
-     ============================================================ -->
-<div class="fab-stack">
-  <a class="fab fab-whatsapp" href="https://wa.me/8801818120900" target="_blank" rel="noopener" aria-label="Chat on WhatsApp" data-i18n-aria="a11y.wa">
-    <i class="fa-brands fa-whatsapp" aria-hidden="true"></i>
-  </a>
-  <a class="fab fab-messenger" href="https://m.me/" target="_blank" rel="noopener" aria-label="Chat on Messenger" data-i18n-aria="a11y.msgr">
-    <i class="fa-brands fa-facebook-messenger" aria-hidden="true"></i>
-  </a>
-  <a class="fab fab-call" href="tel:+8801818120900" aria-label="Call us" data-i18n-aria="a11y.call">
-    <i class="fa-solid fa-phone" aria-hidden="true"></i>
-  </a>
-  <a class="fab fab-email" href="mailto:support@khoozo.com" aria-label="Email us" data-i18n-aria="a11y.email">
-    <i class="fa-solid fa-envelope" aria-hidden="true"></i>
-  </a>
-</div>
-
-<button class="back-to-top" id="backToTop" aria-label="Back to top" data-i18n-aria="a11y.top">
-  <i class="fa-solid fa-arrow-up" aria-hidden="true"></i>
-</button>
-
-<!-- ============================================================
-     SCRIPTS
-     ============================================================ -->
-<script src="js/i18n.js" defer></script>
-<script src="js/reviews-data.js" defer></script>
-<script src="js/nav.js" defer></script>
-<script src="js/review-toast.js" defer></script>
-<script src="js/favorites.js" defer></script>
-<script src="js/projects-data.js" defer></script>
-<script src="js/products.js" defer></script>
-<script src="js/cart.js" defer></script>
-<script src="js/main.js" defer></script>
-<script src="js/animation.js" defer></script>
-<script src="js/auth.js" defer></script>
-<script src="js/catalog.js" defer></script>
+<a class="fab" href="https://wa.me/8801818120900" target="_blank" rel="noopener" aria-label="Chat with Khoozo on WhatsApp"><i class="fa-brands fa-whatsapp" aria-hidden="true"></i></a>
+<script src="js/site-data.js" defer></script>
+<script src="js/site.js" defer></script>
 </body>
 </html>

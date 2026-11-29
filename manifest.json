@@ -1,12 +1,12 @@
 {
   "name": "Khoozo",
   "short_name": "Khoozo",
-  "description": "Bangladesh's neighbourhood marketplace — post a task, get help nearby, or sell online.",
+  "description": "Khoozo: one brand, multiple solutions. The Khoozo App, Khoozo Shop, IT & software, travel, real estate and training.",
   "start_url": "/",
   "scope": "/",
   "display": "standalone",
   "background_color": "#FFFFFF",
-  "theme_color": "#9E1B1B",
+  "theme_color": "#2563EB",
   "icons": [
     {
       "src": "assets/logo.png",

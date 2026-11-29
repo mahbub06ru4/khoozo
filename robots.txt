@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://mahbub06ru4.github.io/khoozo/sitemap.xml
+Sitemap: https://www.khoozo.com/sitemap.xml
