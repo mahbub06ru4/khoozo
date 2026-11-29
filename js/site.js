@@ -90,17 +90,20 @@
 
   /* ---------- Cards from js/site-data.js ---------- */
   const hasData = typeof KHOOZO_SHOP_ITEMS !== "undefined";
-  const shopUrl = (id) => `${KHOOZO_SHOP_URL}/product/${encodeURIComponent(id)}`;
+  const live = typeof KHOOZO_SHOP_LIVE === "undefined" || KHOOZO_SHOP_LIVE;
+  const orderUrl = (item) => `https://wa.me/${KHOOZO_WHATSAPP}?text=${encodeURIComponent(`Hi Khoozo, I want to buy: ${item.title}${item.price ? " (" + taka(item.price) + ")" : ""}. How do I pay?`)}`;
+  const shopUrl = (item) => (live ? `${KHOOZO_SHOP_URL}/product/${encodeURIComponent(item.id)}` : orderUrl(item));
+  const shopCta = (label) => (live ? `${label} <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i>` : `<i class="fa-brands fa-whatsapp" aria-hidden="true"></i> Order on WhatsApp`);
 
   function shopCard(p) {
     const media = p.cover
       ? `<img src="${esc(p.cover)}" alt="" loading="lazy">`
       : `<span class="p-icon" style="background:linear-gradient(135deg,${esc(p.colors[0])},${esc(p.colors[1])})"><i class="${esc(p.icon)}" aria-hidden="true"></i></span>`;
     const price = p.price ? `<span class="price"><b>${taka(p.price)}</b>${p.originalPrice > p.price ? `<s>${taka(p.originalPrice)}</s>` : ""}</span>` : "<span></span>";
-    return `<a class="p-card reveal" href="${shopUrl(p.id)}" target="_blank" rel="noopener">
+    return `<a class="p-card reveal" href="${shopUrl(p)}" target="_blank" rel="noopener">
       <div class="p-media">${media}<span class="p-tag">${p.software ? "Software" : "Digital product"}</span></div>
       <div class="p-body"><h3>${esc(p.title)}</h3><p>${esc(p.tagline)}</p>
-        <div class="p-foot">${price}<span class="link-arrow">View in Shop <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i></span></div></div></a>`;
+        <div class="p-foot">${price}<span class="link-arrow">${shopCta("View in Shop")}</span></div></div></a>`;
   }
 
   const projectImg = (p) => (p.gallery[0] && p.gallery[0].src) || "";
@@ -114,10 +117,10 @@
   }
 
   function courseCard(c) {
-    return `<a class="p-card reveal" href="${shopUrl(c.id)}" target="_blank" rel="noopener">
+    return `<a class="p-card reveal" href="${shopUrl(c)}" target="_blank" rel="noopener">
       <div class="p-media"><img src="${esc(c.image)}" alt="" loading="lazy"><span class="p-tag">Course</span></div>
       <div class="p-body"><h3>${esc(c.title)}</h3><p>${esc(c.summary)}</p>
-        <div class="p-foot"><span class="price"><b>${taka(c.price)}</b>${c.originalPrice > c.price ? `<s>${taka(c.originalPrice)}</s>` : ""}</span><span class="link-arrow">Enrol <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i></span></div></div></a>`;
+        <div class="p-foot"><span class="price"><b>${taka(c.price)}</b>${c.originalPrice > c.price ? `<s>${taka(c.originalPrice)}</s>` : ""}</span><span class="link-arrow">${shopCta("Enrol")}</span></div></div></a>`;
   }
 
   if (hasData) {

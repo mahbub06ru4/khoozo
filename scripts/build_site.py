@@ -19,6 +19,11 @@ import subprocess
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SITE = "https://www.khoozo.com"
 SHOP = "https://shop.khoozo.com"
+# Set to True once shop.khoozo.com is online (also KHOOZO_SHOP_LIVE in js/site-data.js).
+# While False, shop buttons stay on this site and products are ordered on WhatsApp.
+SHOP_LIVE = False
+SHOP_A = f'href="{SHOP}" target="_blank" rel="noopener"' if SHOP_LIVE else 'href="shop.html"'
+SHOP_ICON = "fa-arrow-up-right-from-square" if SHOP_LIVE else "fa-arrow-right"
 PHONE = "+8801818120900"
 PHONE_SHOW = "+88 01818-120900"
 WA = "8801818120900"
@@ -117,12 +122,12 @@ def header(page, solid):
       {link("about.html", "About Us")}
       {link("contact.html", "Contact")}
       <div class="nav-mobile-foot">
-        <a class="btn btn-primary" href="{SHOP}" target="_blank" rel="noopener">Visit Khoozo Shop <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i></a>
+        <a class="btn btn-primary" {SHOP_A}>Visit Khoozo Shop <i class="fa-solid {SHOP_ICON}" aria-hidden="true"></i></a>
         <a class="btn btn-ghost" href="https://wa.me/{WA}" target="_blank" rel="noopener"><i class="fa-brands fa-whatsapp" aria-hidden="true"></i> WhatsApp us</a>
       </div>
     </nav>
     <div class="header-cta">
-      <a class="btn btn-primary btn-sm" href="{SHOP}" target="_blank" rel="noopener">Visit Shop <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i></a>
+      <a class="btn btn-primary btn-sm" {SHOP_A}>Visit Shop <i class="fa-solid {SHOP_ICON}" aria-hidden="true"></i></a>
     </div>
     <button class="burger" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mainNav"><span></span><span></span><span></span></button>
   </div>
@@ -332,7 +337,7 @@ def build_index():
   <div class="container">
     <div class="section-head reveal"><p class="eyebrow">From the Khoozo Shop</p><h2>Featured products &amp; software</h2><p>Practical guides, apps and ready-made software for jobs, study and business, available in our online store.</p></div>
     <div class="grid grid-3" id="featuredProducts" data-ids="school-management-software,english-booster,cnf-backoffice-system,kids-brain-booster,ats-cv-vault,fcommerce-business-toolkit"></div>
-    <div class="center" style="margin-top:40px"><a class="btn btn-primary" href="{SHOP}" target="_blank" rel="noopener">Visit Khoozo Shop <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i></a></div>
+    <div class="center" style="margin-top:40px"><a class="btn btn-primary" {SHOP_A}>Visit Khoozo Shop <i class="fa-solid {SHOP_ICON}" aria-hidden="true"></i></a></div>
   </div>
 </section>
 
@@ -460,8 +465,9 @@ def build_app():
 
 def build_shop():
     main = page_hero("Shop", "Khoozo Shop", "Digital products, software &amp; courses",
-                     "Practical guides, apps, ready-made business software and career courses. Browse here, then buy securely in our online store.",
-                     f'<a class="btn btn-light" href="{SHOP}" target="_blank" rel="noopener">Visit shop.khoozo.com <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i></a>') + f"""
+                     "Practical guides, apps, ready-made business software and career courses. " + ("Browse here, then buy securely in our online store." if SHOP_LIVE else "Pick what you need and order it on WhatsApp. Pay with bKash."),
+                     (f'<a class="btn btn-light" href="{SHOP}" target="_blank" rel="noopener">Visit shop.khoozo.com <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i></a>' if SHOP_LIVE
+                      else f'<a class="btn btn-light" href="https://wa.me/{WA}?text=Hi%20Khoozo%2C%20I%20want%20to%20buy%20a%20product." target="_blank" rel="noopener"><i class="fa-brands fa-whatsapp" aria-hidden="true"></i> Order on WhatsApp</a>')) + f"""
 <section class="section tint"><div class="container">
   <div class="center reveal"><div class="tabs" id="shopTabs" role="tablist" aria-label="Filter products">
     <button class="tab is-active" type="button" role="tab" aria-selected="true" data-kind="all">All</button>
@@ -479,8 +485,8 @@ def build_shop():
   {why("fa-mobile-screen-button", "Pay with bKash", "Simple, familiar payment, with support on WhatsApp if you need help.", .08)}
   {why("fa-wand-magic-sparkles", "Need it customised?", "We can adapt any of our software to fit your business. Just ask.", .16)}
 </div></section>
-{cta("Need custom software?", "We build any software, or customise our ready-made products to fit your business.", ("contact.html?topic=Custom%20software", "Get a free quote"), (SHOP, "Visit the Shop"))}"""
-    build("shop.html", "Shop: Digital Products, Software & Courses", "Browse Khoozo's digital products, business software and career courses, and buy them at shop.khoozo.com.", main, scripts=WITH_DATA)
+{cta("Need custom software?", "We build any software, or customise our ready-made products to fit your business.", ("contact.html?topic=Custom%20software", "Get a free quote"), (SHOP if SHOP_LIVE else f"https://wa.me/{WA}", "Visit the Shop" if SHOP_LIVE else "WhatsApp us"))}"""
+    build("shop.html", "Shop: Digital Products, Software & Courses", "Browse Khoozo's digital products, business software and career courses, and order them on WhatsApp or at shop.khoozo.com.", main, scripts=WITH_DATA)
 
 
 def build_projects():
@@ -687,9 +693,10 @@ def build_404():
 
 
 # Old shop / account pages: their URLs keep working and point to the new store.
+_STORE = SHOP if SHOP_LIVE else "shop.html"
 REDIRECTS = {
-    "cart.html": SHOP, "favorites.html": SHOP, "login.html": SHOP, "pay.html": SHOP, "pay-result.html": SHOP,
-    "pay-gateway.html": SHOP, "product.html": SHOP, "course.html": SHOP, "ecommerce.html": SHOP, "admin.html": SHOP,
+    "cart.html": _STORE, "favorites.html": _STORE, "login.html": _STORE, "pay.html": _STORE, "pay-result.html": _STORE,
+    "pay-gateway.html": _STORE, "product.html": _STORE, "course.html": _STORE, "ecommerce.html": _STORE, "admin.html": _STORE,
     "team.html": "about.html", "property.html": "realestate.html",
 }
 

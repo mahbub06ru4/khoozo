@@ -4,6 +4,9 @@
    Edit here. Shop items link to the separate store at shop.khoozo.com. */
 "use strict";
 const KHOOZO_SHOP_URL = "https://shop.khoozo.com";
+// false until shop.khoozo.com is online: product cards then open WhatsApp with the order filled in.
+const KHOOZO_SHOP_LIVE = false;
+const KHOOZO_WHATSAPP = "8801818120900";
 const KHOOZO_PROJECTS = [
   {
     "id": "dokanbondhu",
