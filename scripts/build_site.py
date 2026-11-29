@@ -207,10 +207,13 @@ def checks(items):
     return '<ul class="check-list">' + "".join(f'<li><i class="fa-solid fa-check" aria-hidden="true"></i><span>{x}</span></li>' for x in items) + "</ul>"
 
 
-def fcard(icon, title, text, points=(), href=None, more="Learn more", status=None, feature=False, delay=0):
+def fcard(icon, title, text, points=(), href=None, more="Learn more", status=None, feature=False, delay=0, enquire=None):
     st = f'<span class="status {status[0]}">{status[1]}</span>' if status else ""
     pts = ("<ul>" + "".join(f'<li><i class="fa-solid fa-circle" aria-hidden="true"></i><span>{p}</span></li>' for p in points) + "</ul>") if points else ""
     link = f'<a class="link-arrow" href="{href}">{more} <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>' if href else ""
+    if enquire:
+        link = f'<div class="f-links">{link}<a class="f-enquire" href="contact.html?topic={enquire}">Enquire</a></div>'
+
     return f"""<article class="f-card reveal{' is-feature' if feature else ''}" style="--d:{delay}s">{st}
   <span class="ic"><i class="fa-solid {icon}" aria-hidden="true"></i></span>
   <h3>{title}</h3><p>{text}</p>{pts}{link}
@@ -260,6 +263,14 @@ DIV_CARDS = [
 ]
 
 
+BIZ_CARDS = [c for c in DIV_CARDS if c[4] in ("it.html", "travel.html", "realestate.html", "training.html")]
+TOPICS = {"it.html": "Custom%20software", "travel.html": "Travel%20%26%20visa", "realestate.html": "Real%20estate", "training.html": "Training%20%26%20courses"}
+
+
+def business_grid():
+    return "".join(fcard(i, t, d, p, h, "Learn more", s, delay=(n % 4) * 0.08, enquire=TOPICS[h]) for n, (i, t, d, p, h, s) in enumerate(BIZ_CARDS))
+
+
 def division_grid():
     return "".join(fcard(i, t, d, p, h, "Learn more", s, feature=(n == 0), delay=(n % 3) * 0.08) for n, (i, t, d, p, h, s) in enumerate(DIV_CARDS))
 
@@ -277,22 +288,43 @@ def build_index():
         <a class="btn btn-primary" href="solutions.html">Explore Our Solutions <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
         <a class="btn btn-ghost" href="shop.html"><i class="fa-solid fa-bag-shopping" aria-hidden="true"></i> Discover Khoozo Shop</a>
       </div>
-      <div class="hero-chips"><span><i class="fa-solid fa-mobile-screen" aria-hidden="true"></i> Khoozo App</span><span><i class="fa-solid fa-laptop-code" aria-hidden="true"></i> Software</span><span><i class="fa-solid fa-plane" aria-hidden="true"></i> Travel</span><span><i class="fa-solid fa-building" aria-hidden="true"></i> Real Estate</span><span><i class="fa-solid fa-graduation-cap" aria-hidden="true"></i> Training</span></div>
+      <a class="hero-play" href="{PLAY}" target="_blank" rel="noopener"><i class="fa-brands fa-google-play" aria-hidden="true"></i><span>Get the Khoozo App on <b>Google Play</b></span><i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+      <div class="hero-chips"><span><i class="fa-solid fa-mobile-screen" aria-hidden="true"></i> Khoozo App</span><span><i class="fa-solid fa-bag-shopping" aria-hidden="true"></i> Shop</span><span><i class="fa-solid fa-laptop-code" aria-hidden="true"></i> Software</span><span><i class="fa-solid fa-plane" aria-hidden="true"></i> Travel</span><span><i class="fa-solid fa-building" aria-hidden="true"></i> Real Estate</span><span><i class="fa-solid fa-graduation-cap" aria-hidden="true"></i> Training</span></div>
     </div>
     <div class="phones reveal" style="--d:.15s" aria-hidden="true">
       <div class="phone p2"><img src="assets/app/showcase/13-explore.jpg" alt="" width="390" height="845"></div>
       <div class="phone p3"><img src="assets/app/showcase/08-compare-offers.jpg" alt="" width="390" height="845" loading="lazy"></div>
       <div class="phone p1"><img src="assets/app/showcase/01-home.jpg" alt="" width="390" height="845"></div>
       <div class="float-card f1"><i class="fa-solid fa-hand-holding-heart"></i><span>Get help nearby<small>Post a task, compare offers</small></span></div>
-      <div class="float-card f2"><i class="fa-solid fa-shield-halved"></i><span>Every post reviewed<small>Numbers stay private</small></span></div>
+      <a class="shop-peek" href="shop.html" tabindex="-1">
+        <img src="assets/shop/school-management/cover.jpg" alt="" width="1200" height="630">
+        <span><small>Khoozo Shop</small><b>School Management Software</b><em>৳3,000 <s>৳10,000</s></em></span>
+      </a>
     </div>
   </div>
 </section>
 
-<section class="section tint" id="solutions">
-  <div class="container">
-    <div class="section-head reveal"><p class="eyebrow">Our Solutions</p><h2>Everything we do, under one brand</h2><p>Six divisions, one team and one standard: a clear scope, honest pricing and a single contact from start to finish.</p></div>
-    <div class="grid grid-3">{division_grid()}</div>
+<section class="section tint app-show" id="app">
+  <div class="container split">
+    <div class="phones reveal" aria-hidden="true">
+      <div class="phone p2"><img src="assets/app/showcase/04-create-post.jpg" alt="" loading="lazy" width="390" height="845"></div>
+      <div class="phone p3"><img src="assets/app/showcase/18-offer-to-help.jpg" alt="" loading="lazy" width="390" height="845"></div>
+      <div class="phone p1"><img src="assets/app/showcase/08-compare-offers.jpg" alt="" loading="lazy" width="390" height="845"></div>
+    </div>
+    <div class="reveal" style="--d:.1s">
+      <p class="eyebrow">Khoozo App</p>
+      <h2>Get help nearby, or earn by helping</h2>
+      <p>A task marketplace for Bangladesh, in Bangla and English. Every post is reviewed, and phone numbers stay private until you accept an offer.</p>
+      <ol class="feature-steps">
+        <li><span class="fs-ic"><i class="fa-solid fa-pen-to-square" aria-hidden="true"></i></span><div><b>Post a task</b><p>Describe what you need, set a budget and choose how long people can send offers.</p></div></li>
+        <li><span class="fs-ic"><i class="fa-solid fa-hand-holding-dollar" aria-hidden="true"></i></span><div><b>Compare offers</b><p>People nearby send offers. Check their profiles and reviews, then accept the one you trust.</p></div></li>
+        <li><span class="fs-ic"><i class="fa-solid fa-coins" aria-hidden="true"></i></span><div><b>Earn by helping</b><p>Browse tasks around you and send offers for the jobs you can do well.</p></div></li>
+      </ol>
+      <div class="hero-actions">
+        <a class="store-badge" href="{PLAY}" target="_blank" rel="noopener" aria-label="Get Khoozo on Google Play"><i class="fa-brands fa-google-play" aria-hidden="true"></i><span><small>Get it on</small><b>Google Play</b></span></a>
+        <a class="btn btn-ghost" href="app.html">See how it works <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+      </div>
+    </div>
   </div>
 </section>
 
@@ -304,7 +336,15 @@ def build_index():
   </div>
 </section>
 
-<section class="section tint">
+<section class="section tint" id="solutions">
+  <div class="container">
+    <div class="section-head reveal"><p class="eyebrow">Business solutions</p><h2>Services from the Khoozo team</h2><p>Beyond the app and the shop, our team works directly with you on software, travel, property and learning.</p></div>
+    <div class="grid grid-4">{business_grid()}</div>
+    <div class="center" style="margin-top:40px"><a class="btn btn-ghost" href="solutions.html">All solutions <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a></div>
+  </div>
+</section>
+
+<section class="section">
   <div class="container">
     <div class="section-head reveal"><p class="eyebrow">Why choose Khoozo?</p><h2>Practical technology, real support</h2></div>
     <div class="grid grid-3">
@@ -318,7 +358,7 @@ def build_index():
   </div>
 </section>
 
-<section class="section">
+<section class="section tint">
   <div class="container">
     <div class="section-head reveal"><p class="eyebrow">Featured projects</p><h2>Software we have built</h2><p>From a retail POS to a full travel agency platform, here is some of our recent work.</p></div>
     <div class="grid grid-3" id="projectGrid" data-limit="6"></div>
@@ -326,13 +366,20 @@ def build_index():
   </div>
 </section>
 
-<section class="section tint">
+<section class="section" id="reviews" hidden>
+  <div class="container">
+    <div class="section-head reveal"><p class="eyebrow">Customer voices</p><h2>What our customers say</h2></div>
+    <div class="grid grid-3" id="reviewGrid"></div>
+  </div>
+</section>
+
+<section class="section">
   <div class="container split">
     <div class="reveal">
       <p class="eyebrow">About Khoozo</p>
       <h2>A software team that grew into a multi-service brand</h2>
       <p>Khoozo started as a software team and grew into IT and software, real estate, travel, training and digital products, because we kept seeing the same problem: people deserve the same clear plan for a property or a visa as for a software project.</p>
-      {checks(["<b>Mission:</b> honest, technology-enabled solutions that replace guesswork with clear guidance.", "<b>Vision:</b> to become Bangladesh's favourite app for everyday tasks, and a trusted home for digital learning and software.", "<b>Values:</b> transparency, reliability, respect for your time and continuous improvement."])}
+      {checks(["<b>Mission:</b> honest, technology-enabled solutions that replace guesswork with clear guidance.", "<b>Vision:</b> to be Bangladesh's trusted one-stop brand for technology, digital products and everyday services.", "<b>Values:</b> transparency, reliability, respect for your time and continuous improvement."])}
       <a class="btn btn-primary" href="about.html">More about us <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
     </div>
     <div class="media-frame reveal" style="--d:.1s"><img src="assets/promo/1-en-wide.jpg" alt="Khoozo App: post a task and get offers nearby" loading="lazy" width="1600" height="560"></div>
@@ -473,7 +520,7 @@ def build_about():
 <section class="section tint"><div class="container">
   <div class="grid grid-3">
     {fcard("fa-bullseye", "Our Mission", "To deliver honest, technology-enabled solutions across software, travel, real estate and learning, replacing guesswork with clear guidance at every step.", feature=True)}
-    {fcard("fa-eye", "Our Vision", "To become Bangladesh's favourite app for getting everyday tasks done, and a trusted home for digital learning and software.", delay=.08)}
+    {fcard("fa-eye", "Our Vision", "To be Bangladesh's trusted one-stop brand for technology, digital products and everyday services, for people and for businesses.", delay=.08)}
     {fcard("fa-handshake", "Our Commitment", "Transparent pricing, documented timelines and a direct line to a real specialist, never a call centre.", delay=.16)}
   </div>
 </div></section>
@@ -513,7 +560,7 @@ def build_contact():
                      "Message us on WhatsApp, call, or send the form below. A real person from our team will reply, usually within one business day.") + f"""
 <section class="section tint"><div class="container contact-grid">
   <div class="reveal">
-    <a class="c-card" href="https://wa.me/{WA}" target="_blank" rel="noopener"><span class="ic"><i class="fa-brands fa-whatsapp" aria-hidden="true"></i></span><span><small>WhatsApp</small><b>{PHONE_SHOW}</b></span></a>
+    <a class="c-card c-wa" href="https://wa.me/{WA}?text=Hi%20Khoozo" target="_blank" rel="noopener"><span class="ic"><i class="fa-brands fa-whatsapp" aria-hidden="true"></i></span><span><small>Fastest reply · WhatsApp</small><b>Chat with us now</b></span><i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
     <a class="c-card" href="tel:{PHONE}"><span class="ic"><i class="fa-solid fa-phone" aria-hidden="true"></i></span><span><small>Phone</small><b>{PHONE_SHOW}</b></span></a>
     <a class="c-card" href="mailto:{EMAIL}"><span class="ic"><i class="fa-solid fa-envelope" aria-hidden="true"></i></span><span><small>Email</small><b>{EMAIL}</b></span></a>
     <div class="c-card"><span class="ic"><i class="fa-solid fa-location-dot" aria-hidden="true"></i></span><span><small>Office</small><b>Dhaka, Bangladesh</b></span></div>

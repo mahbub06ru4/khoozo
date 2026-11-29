@@ -435,3 +435,58 @@ a.c-card:hover { transform: translateY(-3px); box-shadow: var(--shadow); color: 
   .footer-bottom a { margin: 0 14px 0 0; }
   .brand b { font-size: 1.2rem; }
 }
+
+/* REFINEMENTS (round 2) ------------------------------------------ */
+.hero-play { display: inline-flex; align-items: center; gap: 12px; margin-top: 22px; padding: 10px 16px 10px 12px; border-radius: 14px; background: var(--bg); border: 1px solid var(--line); color: var(--ink-2); font-size: .92rem; transition: border-color .2s, transform .2s, box-shadow .2s; }
+.hero-play > i:first-child { width: 34px; height: 34px; border-radius: 10px; display: grid; place-items: center; color: #fff; background: var(--navy); }
+.hero-play b { color: var(--ink); }
+.hero-play > i:last-child { color: var(--blue); font-size: .8rem; transition: transform .2s; }
+.hero-play:hover { color: var(--ink-2); border-color: var(--blue); transform: translateY(-2px); box-shadow: var(--shadow); }
+.hero-play:hover > i:last-child { transform: translateX(3px); }
+
+.shop-peek { position: absolute; z-index: 5; right: -2%; bottom: 26px; width: 230px; display: block; border-radius: 18px; background: #fff; box-shadow: 0 24px 50px -18px rgba(11,27,63,.45); overflow: hidden; color: var(--ink); animation: float 7s ease-in-out infinite reverse; transition: box-shadow .2s; }
+.shop-peek:hover { color: var(--ink); box-shadow: var(--shadow-lg); }
+.shop-peek img { width: 100%; aspect-ratio: 1200 / 630; object-fit: cover; }
+.shop-peek span { display: block; padding: 10px 14px 12px; }
+.shop-peek small { display: inline-block; font-size: .68rem; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; color: var(--blue); }
+.shop-peek b { display: block; font-family: var(--font-head); font-size: .9rem; line-height: 1.3; margin: 2px 0 4px; }
+.shop-peek em { font-style: normal; font-family: var(--font-head); font-weight: 800; font-size: .95rem; }
+.shop-peek s { color: var(--muted); font-weight: 500; font-size: .78rem; margin-left: 4px; }
+
+.app-show .phones { height: 560px; }
+.feature-steps { display: grid; gap: 14px; margin: 26px 0 30px; padding: 0; list-style: none; }
+.feature-steps li { display: flex; gap: 16px; align-items: flex-start; padding: 16px 18px; border-radius: var(--r); background: #fff; box-shadow: var(--shadow-sm), 0 0 0 1px var(--line); transition: transform .25s var(--ease), box-shadow .25s; }
+.feature-steps li:hover { transform: translateX(6px); box-shadow: var(--shadow); }
+.fs-ic { flex-shrink: 0; width: 46px; height: 46px; border-radius: 14px; display: grid; place-items: center; color: #fff; background: var(--grad); box-shadow: 0 10px 20px -10px rgba(37,99,235,.7); }
+.feature-steps b { display: block; font-family: var(--font-head); color: var(--ink); margin-bottom: 2px; }
+.feature-steps p { margin: 0; font-size: .92rem; color: var(--muted); }
+
+.f-links { margin-top: auto; display: flex; align-items: center; justify-content: center; gap: 18px; flex-wrap: wrap; }
+.f-enquire { font-weight: 700; font-family: var(--font-head); font-size: .92rem; color: var(--ink-2); padding: 6px 14px; border-radius: 999px; border: 1.5px solid var(--line); transition: border-color .2s, color .2s, background .2s; }
+.f-enquire:hover { color: var(--blue); border-color: var(--blue); background: var(--blue-50); }
+.grid-4 .f-card { padding: 30px 22px 26px; }
+.grid-4 .f-card .ic { width: 68px; height: 68px; font-size: 1.45rem; }
+
+.review { position: relative; padding: 28px; border-radius: var(--r-lg); background: #fff; box-shadow: var(--shadow-sm), 0 0 0 1px var(--line); }
+.review::before { content: "\201C"; position: absolute; top: 4px; right: 22px; font-family: var(--font-head); font-size: 5rem; line-height: 1; color: var(--blue-50); }
+.review .stars { color: var(--amber); font-size: .85rem; margin-bottom: 12px; }
+.review p { position: relative; color: var(--ink-2); }
+.review footer { display: flex; justify-content: space-between; gap: 10px; font-size: .85rem; color: var(--muted); }
+.review footer b { color: var(--ink); font-family: var(--font-head); }
+
+@media (max-width: 1080px) { .shop-peek { right: 2%; } }
+@media (max-width: 640px) {
+  .shop-peek { width: 160px; right: -4px; bottom: 0; border-radius: 14px; }
+  .shop-peek span { padding: 8px 10px; }
+  .shop-peek b { font-size: .76rem; }
+  .shop-peek em { font-size: .82rem; }
+  .app-show .phones { height: 420px; }
+  .hero-play { font-size: .85rem; }
+}
+.c-wa { background: linear-gradient(135deg, #22C55E, #16A34A); color: #fff; box-shadow: 0 16px 30px -14px rgba(22,163,74,.7); }
+.c-wa:hover { color: #fff !important; }
+.c-wa .ic { background: rgba(255,255,255,.2); }
+.c-wa small { color: #dcfce7; }
+.c-wa > i { margin-left: auto; transition: transform .2s; }
+.c-wa:hover > i { transform: translateX(4px); }
+@media (max-width: 960px) { .app-show .phones { order: 2; } }

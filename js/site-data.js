@@ -860,3 +860,11 @@ const KHOOZO_COURSES = [
     "hours": 36
   }
 ];
+
+/* Customer reviews for the homepage. The section stays hidden while this
+   list is empty. ONLY add real reviews (a Facebook comment, WhatsApp
+   message or Google review), with the customer's permission. Example:
+   { name: "Rafiul I.", rating: 5, source: "Facebook", text: "Got the files right after paying.", service: "ATS CV Vault", date: "2026-11-10" },
+*/
+const KHOOZO_REVIEWS = [
+];

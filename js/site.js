@@ -162,6 +162,16 @@
         `<figure class="shot"><img src="${esc(s.src)}" alt="${esc(s.title)}" loading="lazy"><figcaption><b>${esc(s.title)}</b><span>${esc(s.text)}</span></figcaption></figure>`).join("");
     }
 
+    /* Customer reviews: shown only when real ones exist */
+    const reviews = typeof KHOOZO_REVIEWS !== "undefined" ? KHOOZO_REVIEWS : [];
+    const reviewBox = $("#reviews");
+    if (reviewBox && reviews.length) {
+      $("#reviewGrid").innerHTML = reviews.map((r) => `<blockquote class="review reveal">
+        <div class="stars" aria-label="${Number(r.rating) || 5} out of 5">${"<i class=\"fa-solid fa-star\"></i>".repeat(Number(r.rating) || 5)}</div>
+        <p>${esc(r.text)}</p><footer><span><b>${esc(r.name)}</b>${r.service ? " · " + esc(r.service) : ""}</span><span>${esc(r.source || "")}</span></footer></blockquote>`).join("");
+      reviewBox.hidden = false;
+    }
+
     /* project.html?id=… */
     const detail = $("#projectDetail");
     if (detail) {
