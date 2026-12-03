@@ -106,7 +106,7 @@ ul { padding: 0; margin: 0; list-style: none; }
 .brand:hover { color: var(--ink); }
 .brand img { height: 54px; width: auto; transition: height .3s; }
 .site-header.is-scrolled .brand img { height: 46px; }
-.footer .brand img { height: 76px; }
+.footer .brand img { height: 120px; }
 .brand b { font-family: var(--font-head); font-size: 1.35rem; font-weight: 800; letter-spacing: -.02em; }
 .nav { display: flex; align-items: center; gap: 4px; margin-left: auto; }
 .nav > a, .nav-drop > button {
