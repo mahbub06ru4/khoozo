@@ -87,10 +87,26 @@ def head(page, title, desc, og_image="assets/logo.png", extra=""):
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
-<link rel="stylesheet" href="css/site.css">
+<link rel="stylesheet" href="css/site.css?v=3">
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8779372289272533" crossorigin="anonymous"></script>
 {extra}</head>
 """
+
+
+# Khoozo's other sites, linked from the menu, the footer and the matching service pages.
+PORTALS = [
+    ("https://academy.khoozo.com/", "fa-graduation-cap", "Training"),
+    ("https://ota.khoozo.com/", "fa-plane-departure", "Travel"),
+    ("https://topnews.khoozo.com/", "fa-newspaper", "News"),
+    ("https://blog.khoozo.com/", "fa-pen-nib", "Blog"),
+]
+
+
+def portal_links(icons=True):
+    return "".join(
+        f'<a href="{u}" target="_blank" rel="noopener">' + (f'<i class="fa-solid {i}" aria-hidden="true"></i> ' if icons else "") + f"{n}</a>"
+        for u, i, n in PORTALS
+    )
 
 
 def header(page, solid):
@@ -114,6 +130,7 @@ def header(page, solid):
         <button type="button" aria-expanded="false" aria-controls="megaMenu">Our Solutions <i class="fa-solid fa-chevron-down" aria-hidden="true"></i></button>
         <div class="mega" id="megaMenu">
           {mega}
+          <div class="mega-ext">{portal_links()}</div>
           <div class="mega-foot"><span>Not sure which fits? We'll point you the right way.</span><a class="link-arrow" href="solutions.html">All solutions <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a></div>
         </div>
       </div>
@@ -160,8 +177,7 @@ def footer(scripts=("js/site.js",)):
       <a href="about.html">About Us</a>
       <a href="projects.html">Projects</a>
       <a href="contact.html">Contact</a>
-      <a href="https://topnews.khoozo.com/" target="_blank" rel="noopener">Top News</a>
-      <a href="https://blog.khoozo.com/" target="_blank" rel="noopener">Blog</a>
+      {portal_links(icons=False)}
     </div>
     <div class="footer-col">
       <h4>Get in touch</h4>
@@ -596,10 +612,11 @@ def build_contact():
 CREDIT = "Photo via Wikimedia Commons (CC BY / CC BY-SA / CC0): Slippery slope302, Dragfyre, Julian Herzog, Alejandro Escamilla &amp; Markus Spiske."
 
 
-def service_page(page, crumb, eyebrow, title, lede, cards, intro_title, intro_text, intro_points, image, image_alt, topic, extra="", desc="", scripts=("js/site.js",), credit=False):
+def service_page(page, crumb, eyebrow, title, lede, cards, intro_title, intro_text, intro_points, image, image_alt, topic, extra="", desc="", scripts=("js/site.js",), credit=False, portal=None):
     grid = "".join(fcard(i, t, d, delay=(n % 3) * .08, feature=(n == 0)) for n, (i, t, d) in enumerate(cards))
     cols = "grid-3" if len(cards) % 3 == 0 else "grid-2" if len(cards) == 4 else "grid-3"
-    main = page_hero(crumb, eyebrow, title, lede, f'<a class="btn btn-light" href="contact.html?topic={topic}">Get a free consultation <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a><a class="btn btn-outline-light" href="https://wa.me/{WA}" target="_blank" rel="noopener"><i class="fa-brands fa-whatsapp" aria-hidden="true"></i> WhatsApp</a>') + f"""
+    visit = f'<a class="btn btn-light" href="{portal[0]}" target="_blank" rel="noopener">{portal[1]} <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i></a>' if portal else ""
+    main = page_hero(crumb, eyebrow, title, lede, visit + f'<a class="btn btn-light" href="contact.html?topic={topic}">Get a free consultation <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a><a class="btn btn-outline-light" href="https://wa.me/{WA}" target="_blank" rel="noopener"><i class="fa-brands fa-whatsapp" aria-hidden="true"></i> WhatsApp</a>') + f"""
 <section class="section tint"><div class="container">
   <div class="section-head reveal"><p class="eyebrow">What we offer</p><h2>Our {crumb.lower()} services</h2></div>
   <div class="grid {cols}">{grid}</div>
@@ -642,7 +659,7 @@ def build_services():
                   ("fa-hotel", "Holiday Planning", "Hotel booking, itinerary design and on-trip support for family and group holidays.")],
                  "One contact for the whole journey", "From your first question to the day you fly, one specialist handles your file and keeps you updated.",
                  ["Clear document checklists", "Honest advice on your chances and costs", "Fares compared across airlines", "Support on WhatsApp during your trip"],
-                 "assets/training/visa.jpg", "Passport and visa documents", "Travel%20%26%20visa", credit=True,
+                 "assets/training/visa.jpg", "Passport and visa documents", "Travel%20%26%20visa", credit=True, portal=("https://ota.khoozo.com/", "Visit Khoozo Travel"),
                  desc="Khoozo Travel: student visas, university admission, air tickets and holiday packages from Dhaka, Bangladesh.")
     service_page("realestate.html", "Real Estate", "Khoozo Real Estate", "Property decisions, made with full transparency",
                  "Land share opportunities, apartment buying guidance and advisory for builders, with legal checks and clear documentation.",
@@ -661,7 +678,7 @@ def build_services():
                   ("fa-comments", "Mentor support", "Weekly reviews and Q&amp;A with your instructor.")],
                  "Courses built around real jobs", "Our instructors teach what they use at work every day, so you learn the skills employers and clients actually ask for.",
                  ["Small batches, limited seats", "Practice with real tools and real projects", "Learn in Bangla, with English materials", "Pay with bKash"],
-                 "assets/training/classroom.jpg", "Students learning in a computer classroom", "Training%20%26%20courses", credit=True,
+                 "assets/training/classroom.jpg", "Students learning in a computer classroom", "Training%20%26%20courses", credit=True, portal=("https://academy.khoozo.com/", "Visit Khoozo Academy"),
                  extra="""<section class="section tint"><div class="container">
   <div class="section-head reveal"><p class="eyebrow">Courses</p><h2>Upcoming courses</h2><p>New batches start soon. Enrol in the Khoozo Shop.</p></div>
   <div class="grid grid-4" id="courseGrid"></div>

@@ -134,6 +134,8 @@ ul { padding: 0; margin: 0; list-style: none; }
 .mega b { display: block; font-family: var(--font-head); font-size: .98rem; }
 .mega small { display: block; color: var(--muted); font-size: .84rem; line-height: 1.45; margin-top: 2px; }
 .mega-foot { grid-column: 1 / -1; display: flex; justify-content: space-between; align-items: center; gap: 12px; margin-top: 6px; padding: 14px 16px; border-radius: 14px; background: var(--grad-soft); font-size: .9rem; color: var(--ink-2); }
+.mega-ext { grid-column: 1 / -1; display: flex; flex-wrap: wrap; gap: 8px; margin-top: 6px; }
+.mega-ext a { display: inline-flex; align-items: center; gap: 8px; padding: 8px 14px; border: 1px solid var(--line); border-radius: 999px; font-size: .88rem; font-weight: 600; color: var(--ink-2); }
 .header-cta { display: flex; align-items: center; gap: 10px; margin-left: 8px; }
 .burger { display: none; width: 46px; height: 46px; border-radius: 12px; border: 1px solid var(--line); background: #fff; cursor: pointer; position: relative; }
 .burger span { position: absolute; left: 13px; right: 13px; height: 2px; border-radius: 2px; background: var(--ink); transition: transform .3s var(--ease), opacity .2s; }
@@ -490,3 +492,9 @@ a.c-card:hover { transform: translateY(-3px); box-shadow: var(--shadow); color: 
 .c-wa > i { margin-left: auto; transition: transform .2s; }
 .c-wa:hover > i { transform: translateX(4px); }
 @media (max-width: 960px) { .app-show .phones { order: 2; } }
+
+/* Narrow desktops: keep the solutions menu inside the left edge. */
+@media (min-width: 961px) and (max-width: 1180px) {
+  .mega { transform: translate(-41%, 8px); }
+  .nav-drop.is-open .mega { transform: translate(-41%, 0); }
+}
