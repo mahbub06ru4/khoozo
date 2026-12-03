@@ -2,7 +2,7 @@
 
 The corporate website for **Khoozo**: *One Brand. Multiple Solutions.* It covers the Khoozo App, the Khoozo Shop, IT & software, travel & visa, real estate, and training & education.
 
-Plain HTML, CSS and JavaScript with no framework and no backend, served by GitHub Pages at **https://www.khoozo.com** (`CNAME`).
+Plain HTML, CSS and JavaScript with no framework and no backend, served by GitHub Pages at **https://platform.khoozo.com** (`CNAME`).
 
 Buying, carts, accounts and checkout live in the separate store at **https://shop.khoozo.com**. This site only links to it.
 
@@ -62,7 +62,7 @@ GitHub Pages serves the `main` branch from the repository root. The repository h
 2. Push to `main`. The site updates within a minute or two.
 
 Settings to keep:
-- GitHub → Settings → Pages: source **Deploy from a branch**, branch `main`, folder `/ (root)`, custom domain `www.khoozo.com`, **Enforce HTTPS** on.
+- GitHub → Settings → Pages: source **Deploy from a branch**, branch `main`, folder `/ (root)`, custom domain `platform.khoozo.com`, **Enforce HTTPS** on.
 - DNS: `www` CNAME → `mahbub06ru4.github.io`. No change is needed for the redesign.
 - `shop.khoozo.com` is a separate site with its own DNS record and hosting.
 

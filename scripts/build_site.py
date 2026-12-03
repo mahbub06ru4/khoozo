@@ -17,7 +17,7 @@ import re
 import subprocess
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-SITE = "https://www.khoozo.com"
+SITE = "https://platform.khoozo.com"
 SHOP = "https://shop.khoozo.com"
 # Set to True once shop.khoozo.com is online (also KHOOZO_SHOP_LIVE in js/site-data.js).
 # While False, shop buttons stay on this site and products are ordered on WhatsApp.
@@ -553,7 +553,7 @@ def build_about():
       <div><dt>Based in</dt><dd>Dhaka, Bangladesh</dd></div>
       <div><dt>Phone / WhatsApp</dt><dd><a href="tel:{PHONE}">{PHONE_SHOW}</a></dd></div>
       <div><dt>Email</dt><dd><a href="mailto:{EMAIL}">{EMAIL}</a></dd></div>
-      <div><dt>Website</dt><dd><a href="{SITE}/">www.khoozo.com</a></dd></div>
+      <div><dt>Website</dt><dd><a href="{SITE}/">platform.khoozo.com</a></dd></div>
     </dl>
   </div>
 </div></section>
