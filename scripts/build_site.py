@@ -95,6 +95,7 @@ def head(page, title, desc, og_image="assets/logo.png", extra=""):
 
 # Khoozo's other sites, linked from the menu, the footer and the matching service pages.
 PORTALS = [
+    ("https://www.khoozo.com/", "fa-bag-shopping", "Shop"),
     ("https://academy.khoozo.com/", "fa-graduation-cap", "Training"),
     ("https://ota.khoozo.com/", "fa-plane-departure", "Travel"),
     ("https://topnews.khoozo.com/", "fa-newspaper", "News"),
