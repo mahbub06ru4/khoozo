@@ -79,9 +79,9 @@ def head(page, title, desc, og_image="assets/logo.png", extra=""):
 <meta name="twitter:title" content="{esc(full_title)}">
 <meta name="twitter:description" content="{esc(desc)}">
 <meta name="twitter:image" content="{SITE}/{og_image}">
-<link rel="icon" href="favicon.ico" sizes="any">
-<link rel="icon" type="image/png" sizes="192x192" href="assets/khoozo-icon-192.png">
-<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="icon" href="favicon.ico?v=2" sizes="any">
+<link rel="icon" type="image/png" sizes="192x192" href="assets/khoozo-icon-192.png?v=2">
+<link rel="apple-touch-icon" href="apple-touch-icon.png?v=2">
 <link rel="manifest" href="manifest.json">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -107,7 +107,7 @@ def header(page, solid):
 <a class="skip-link" href="#main">Skip to content</a>
 <header class="site-header{' is-solid' if solid else ''}">
   <div class="container header-inner">
-    <a class="brand" href="index.html"><img src="assets/khoozo-logo-wide.png" alt="Khoozo (খুঁজো) home" width="149" height="54"></a>
+    <a class="brand" href="index.html"><img src="assets/khoozo-logo-wide.png?v=2" alt="Khoozo (খুঁজো) home" width="149" height="54"></a>
     <nav class="nav" id="mainNav" aria-label="Main">
       {link("index.html", "Home")}
       <div class="nav-drop{sol_cur}">
@@ -147,7 +147,7 @@ def footer(scripts=("js/site.js",)):
     return f"""<footer class="footer">
   <div class="container footer-grid">
     <div>
-      <a class="brand" href="index.html"><img src="assets/khoozo-logo.png" alt="Khoozo (খুঁজো)" width="94" height="120" loading="lazy"></a>
+      <a class="brand" href="index.html"><img src="assets/khoozo-logo.png?v=2" alt="Khoozo (খুঁজো)" width="94" height="120" loading="lazy"></a>
       <p>One brand, multiple solutions: technology, digital products and business services that make everyday life simpler and help businesses grow.</p>
       <div class="socials">{socials}</div>
     </div>
