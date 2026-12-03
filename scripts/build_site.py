@@ -107,7 +107,7 @@ def header(page, solid):
 <a class="skip-link" href="#main">Skip to content</a>
 <header class="site-header{' is-solid' if solid else ''}">
   <div class="container header-inner">
-    <a class="brand" href="index.html"><img src="assets/khoozo-logo-wide.png" alt="Khoozo (খুঁজো) home" width="157" height="54"></a>
+    <a class="brand" href="index.html"><img src="assets/khoozo-logo-wide.png" alt="Khoozo (খুঁজো) home" width="149" height="54"></a>
     <nav class="nav" id="mainNav" aria-label="Main">
       {link("index.html", "Home")}
       <div class="nav-drop{sol_cur}">
